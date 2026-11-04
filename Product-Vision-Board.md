@@ -2,6 +2,8 @@
 
 ## Vision
 
+### Train smarter, not just harder.
+
 Lauftraining verständlicher und individueller gestalten, indem tatsächliche Trainingsdaten genutzt werden, um Läufer*innen bei der Einschätzung ihres Trainingsfortschritts und der Planung ihrer nächsten Einheiten zu unterstützen.
 
 ## Target Group
