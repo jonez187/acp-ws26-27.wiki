@@ -17,7 +17,7 @@ _Für wen ist das Produkt?_
 
 ## Needs
 
-_Welches Problem löst es?_  
+_Welches Problem löst es? / Welchen Nutzen bringt es?_  
 - Übersicht: Trainingsfortschritte, Trainingsumfang und Intensität einfach nachvollziehen können.
 - Individualisierung: Trainingsempfehlungen erhalten, die auf den eigenen Leistungsstand und die bisherigen Aktivitäten abgestimmt sind.
 - Anpassungsfähigkeit: Trainingsplanung an tatsächlich absolvierte oder ausgefallene Einheiten anpassen können.
