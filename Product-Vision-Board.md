@@ -4,29 +4,33 @@
 
 ### Train smarter, not just harder.
 
-Lauftraining verständlicher und individueller gestalten, indem tatsächliche Trainingsdaten genutzt werden, um Läufer*innen bei der Einschätzung ihres Trainingsfortschritts und der Planung ihrer nächsten Einheiten zu unterstützen.
+Individuelleres und verständlicheres Lauftraining durch die intelligente Analyse tatsächlicher Trainingsdaten, um Läufer*innen dabei zu unterstützen, ihre Trainingsziele zu erreichen und zukünftige Trainingseinheiten sinnvoll anzupassen.   
 
 ## Target Group
 
-Freizeitsportler*innen und ambitionierte Hobbyläufer*innen.
+_Für wen ist das Produkt?_  
+- Freizeitsportler*innen, die regelmäßig laufen  
+- Ambitionierte Hobbyläufer*innen mit konkreten sportlichen Zielen  
+- Nutzer*innen von Sportuhren und Fitness-Apps, die ihre Trainingsdaten aufzeichnen
+- Läufer*innen ohne persönlichen Trainer, die Unterstützung bei ihrer Trainingsplanung suchen
 
-- Laufen regelmäßig und verfolgen ein sportliches Ziel.
-- Bereiten sich beispielsweise auf einen 10-km-Lauf, Halbmarathon oder Marathon vor.
-- Zeichnen ihre Aktivitäten mit einer Sportuhr oder App auf.
-- Haben keine persönliche Trainerin oder keinen persönlichen Trainer.
 
 ## Needs
 
-Läufer*innen möchten ihr Training besser verstehen und sinnvoll anpassen können.
-
-- Trainingsfortschritte nachvollziehen.
-- Trainingsumfang und Belastung besser einschätzen.
-- Erkennen, ob sie ihren Trainingszielen näherkommen.
-- Empfehlungen für kommende Trainingseinheiten erhalten.
-- Auf Abweichungen vom geplanten Training reagieren können.
-- Empfehlungen nachvollziehen können.
+_Welches Problem löst es?_  
+- Übersicht: Trainingsfortschritte, Trainingsumfang und Intensität einfach nachvollziehen können.
+- Individualisierung: Trainingsempfehlungen erhalten, die auf den eigenen Leistungsstand und die bisherigen Aktivitäten abgestimmt sind.
+- Anpassungsfähigkeit: Trainingsplanung an tatsächlich absolvierte oder ausgefallene Einheiten anpassen können.
+- Belastungssteuerung: Trainingsbelastung besser einschätzen und eine ausgewogene Verteilung von intensiven und lockeren Einheiten unterstützen.
+- Verständlichkeit: Nachvollziehen können, warum bestimmte Trainingsempfehlungen gegeben werden.
+- Zeitersparnis: Weniger Aufwand für die eigenständige Auswertung und Interpretation von Trainingsdaten.
+- Motivation: Trainingsfortschritte erkennen und durch nachvollziehbare Rückmeldungen motiviert bleiben.
+- Flexibilität: Trainingsempfehlungen an verfügbare Zeit und persönliche Rückmeldungen anpassen können.
 
 ## Product
+
+_Was macht es besonders?_  
+-
 
 Ein KI-gestützter Running Coach, der Trainingsdaten analysiert und individuelle Trainingsempfehlungen gibt.
 
@@ -38,13 +42,6 @@ Geplante Kernfunktionen:
 - Individuelle Vorschläge für die nächsten Trainingseinheiten.
 - Anpassung der Empfehlungen anhand neuer Trainingsdaten und Nutzerfeedback.
 
-### Differenzierung
-
-Im Gegensatz zu einem statischen Trainingsplan berücksichtigt das Produkt tatsächlich absolvierte Trainingseinheiten und das subjektive Feedback der Läufer*innen.
-
-### Technische Machbarkeit
-
-Der erste Prototyp konzentriert sich auf das Lauftraining, den manuellen FIT-Dateiimport und eine Kombination aus regelbasierter Trainingslogik und KI-gestützter Analyse und Erklärung.
 
 ## Business Goals
 
