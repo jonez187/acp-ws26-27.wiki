@@ -1,3 +1,5 @@
+Der erste Prototyp konzentriert sich auf das Lauftraining, den manuellen FIT-Dateiimport und eine Kombination aus regelbasierter Trainingslogik und KI-gestützter Analyse und Erklärung.  
+
 ## 1. KI als Trainingsanalyst
 **Im MVP**  
 Die KI erhält berechnete Trainingskennzahlen und erklärt dem Sportler seine Entwicklung.
@@ -15,3 +17,4 @@ Beispiel: „Für morgen bietet sich ein lockerer Lauf an. Du hast bereits zwei 
 Die KI berücksichtigt langfristig die Abweichungen zwischen Planung und Realität und hilft, den Trainingsplan anzupassen.
 
 Beispiel: Eine ausgefallene Intervalleinheit wird nicht einfach auf den nächsten Tag verschoben, sondern die verbleibende Woche wird neu bewertet.
+
