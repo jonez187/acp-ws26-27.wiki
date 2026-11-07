@@ -30,17 +30,14 @@ _Welches Problem löst es?_
 ## Product
 
 _Was macht es besonders?_  
--
-
-Ein KI-gestützter Running Coach, der Trainingsdaten analysiert und individuelle Trainingsempfehlungen gibt.
-
-Geplante Kernfunktionen:
-
-- Import von Laufaktivitäten über FIT-Dateien.
-- Übersicht über Trainingsumfang, Dauer und Intensität.
-- Analyse und Bewertung bisheriger Trainingseinheiten.
-- Individuelle Vorschläge für die nächsten Trainingseinheiten.
-- Anpassung der Empfehlungen anhand neuer Trainingsdaten und Nutzerfeedback.
+- Eine zentrale Plattform zur Analyse und Visualisierung persönlicher Laufaktivitäten.
+- Automatische Auswertung von Trainingskennzahlen wie Distanz, Dauer, Geschwindigkeit und Trainingsumfang.
+- Übersichtliches Trainings-Dashboard zur Darstellung von Fortschritten und Entwicklungen.
+- KI-gestützte Analyse und Bewertung der absolvierten Trainingseinheiten.
+- Individuelle Empfehlungen für kommende Trainingseinheiten auf Basis der bisherigen Trainingsdaten.
+- Anpassung der Empfehlungen anhand neuer Aktivitäten und subjektiver Rückmeldungen.
+- Kombination aus regelbasierter Trainingslogik und KI zur Erstellung nachvollziehbarer Empfehlungen.
+- Möglichkeit zur späteren Integration weiterer Sportarten und Datenquellen.
 
 
 ## Business Goals
