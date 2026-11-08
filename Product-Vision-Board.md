@@ -12,7 +12,7 @@ _Für wen ist das Produkt?_
 - Freizeitsportler*innen, die regelmäßig laufen  
 - Ambitionierte Hobbyläufer*innen mit konkreten sportlichen Zielen  
 - Nutzer*innen von Sportuhren und Fitness-Apps, die ihre Trainingsdaten aufzeichnen
-- Läufer*innen ohne persönlichen Trainer, die Unterstützung bei ihrer Trainingsplanung suchen
+- Läufer*innen ohne persönlichen Trainer, die Unterstützung bei ihrer Trainingsplanung suchen  
 
 
 ## Needs
@@ -42,4 +42,5 @@ _Was macht es besonders?_
 
 ## Business Goals
 
-Zunächst nicht relevant laut Schimkat.
+Zunächst nicht relevant laut Schimkat.  
+
