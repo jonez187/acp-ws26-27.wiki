@@ -36,7 +36,8 @@ Das Ziel ist es, Läufer*innen dabei zu unterstützen, ihren Trainingsfortschrit
 
 ### 04 · User Research  
 
-- [[Interviews und Erkenntnisse]]  
+- [[Interviewleitfaden]]  
+- [[Interviews]]
 - [[Feedback und Auswertung]]  
 
 ### 05 · Project Documentation  
