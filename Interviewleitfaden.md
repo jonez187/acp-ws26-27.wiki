@@ -1,8 +1,10 @@
-# Interviewleitfaden: AI Running Coach
+# Interviewleitfaden: AI Running Coach  
 
 **Ziel:** Bedürfnisse, Herausforderungen und Erwartungen von Läufer*innen hinsichtlich der Trainingsauswertung und Trainingsplanung ermitteln.
 
-**Dauer:** ca. 10–15 Minuten
+**Dauer:** ca. 10–15 Minuten  
+
+[Google Sheets Interviews](https://docs.google.com/spreadsheets/d/1VjwCeo_nHBLjsXJe9XSBJ8iiaa-3mpuqvvMHWiwyOSw/edit?usp=sharing)  
 
 ## 1. Allgemeine Informationen
 
