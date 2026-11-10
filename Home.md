@@ -17,6 +17,7 @@ Das Ziel ist es, Läufer*innen dabei zu unterstützen, ihren Trainingsfortschrit
 - [[Product Vision Board]]  
 - [[Zielgruppe und Problemstellung]]  
 - [[MVP und Scope]]  
+- [[Wireframes]]  
 - [[User Stories und Akzeptanzkriterien]]  
 
 ### 02 · Agile Process  
