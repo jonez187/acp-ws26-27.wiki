@@ -23,6 +23,7 @@ Das Ziel ist es, Läufer*innen dabei zu unterstützen, ihren Trainingsfortschrit
 ### 02 · Agile Process  
 
 - [[Product Backlog]]  
+- [[Definition of Done]]  
 - [[Sprint 0]]  
 - [[Sprint 1]]  
 - [[Sprint 2]]  
