@@ -18,11 +18,10 @@ Das Ziel ist es, Läufer*innen dabei zu unterstützen, ihren Trainingsfortschrit
 - [[Zielgruppe und Problemstellung]]  
 - [[MVP und Scope]]  
 - [[Wireframes MVP]]  
-- [[User Stories und Akzeptanzkriterien]]  
 
 ### 02 · Agile Process  
 
-- [[Product Backlog]]  
+- [Product Backlog](https://github.com/users/jonez187/projects/3/views/3)  
 - [[Definition of Done]]  
 - [[Sprint 0]]  
 - [[Sprint 1]]  
