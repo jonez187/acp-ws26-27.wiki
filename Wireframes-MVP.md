@@ -1,4 +1,4 @@
-# Wireframes MVP
+Wireframes einen möglichen MVPs
 
 ## 1. Start 
 <img width="600" height="400" alt="1 · Start@2x (1)" src="https://github.com/user-attachments/assets/ff322dcd-3c81-45b5-97e5-b6a9fa36dd7b" />
