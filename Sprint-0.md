@@ -32,7 +32,7 @@ Akzeptanzkriterien stehen in den jeweiligen Issues.
 
 ## Iteration Board
 
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/ae2a2a7f-5864-4c97-aeef-9d67b90a8a2f" />
+<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/ae2a2a7f-5864-4c97-aeef-9d67b90a8a2f" />
 
 [Iteration Board Link](https://github.com/users/jonez187/projects/3/views/1)
  
