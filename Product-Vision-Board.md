@@ -9,10 +9,10 @@ Individuelleres und verständlicheres Lauftraining durch die intelligente Analys
 ## Target Group
 
 _Für wen ist das Produkt?_  
-- Freizeitsportler*innen, die regelmäßig laufen  
-- Ambitionierte Hobbyläufer*innen mit konkreten sportlichen Zielen  
-- Nutzer*innen von Sportuhren und Fitness-Apps, die ihre Trainingsdaten aufzeichnen
-- Läufer*innen ohne persönlichen Trainer, die Unterstützung bei ihrer Trainingsplanung suchen  
+- Freizeit- und ambitionierte Hobbyläufer*innen, die regelmäßig laufen und persönliche sportliche Ziele verfolgen.
+- Läufer*innen, die ihre Aktivitäten mit Sportuhren oder Fitness-Apps aufzeichnen, aber wenig Zeit oder Fachwissen für eine eigenständige Trainingsanalyse haben.
+- Personen, die ohne persönlichen Trainer trainieren und eine unkomplizierte, individuelle Unterstützung bei ihrer Trainingsplanung suchen.
+- Preisbewusste Sportler*innen, die eine kostengünstige Alternative zu kostenpflichtigen Lauf- und Trainingsapps suchen.
 
 
 ## Needs
