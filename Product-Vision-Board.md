@@ -30,13 +30,14 @@ _Welches Problem löst es? / Welchen Nutzen bringt es?_
 ## Product
 
 _Was macht es besonders?_  
-- Eine zentrale Plattform zur Analyse und Visualisierung persönlicher Laufaktivitäten.
+- Eine zentrale, herstellerunabhängige Plattform zur Auswertung persönlicher Laufaktivitäten.
 - Automatische Auswertung von Trainingskennzahlen wie Distanz, Dauer, Geschwindigkeit und Trainingsumfang.
 - Übersichtliches Trainings-Dashboard zur Darstellung von Fortschritten und Entwicklungen.
 - KI-gestützte Analyse und Bewertung der absolvierten Trainingseinheiten.
 - Individuelle Empfehlungen für kommende Trainingseinheiten auf Basis der bisherigen Trainingsdaten.
 - Anpassung der Empfehlungen anhand neuer Aktivitäten und subjektiver Rückmeldungen.
-- Kombination aus regelbasierter Trainingslogik und KI zur Erstellung nachvollziehbarer Empfehlungen.
+- Nachvollziehbare Begründung der Empfehlungen durch die Kombination aus regelbasierter Trainingslogik und KI-gestützter Erklärung.
+- Fokus auf eine flexible und verständliche Unterstützung der nächsten Trainingseinheit statt auf einen starren, langfristigen Trainingsplan.
 - Möglichkeit zur späteren Integration weiterer Sportarten und Datenquellen.
 
 
