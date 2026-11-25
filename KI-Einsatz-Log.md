@@ -1,0 +1,1 @@
+25.11.2026 · Sprint 0 · Claude Code · T-01 Projektgerüst (Vite/React/TS, FastAPI, SQLAlchemy, pytest, README) · übernommen · Mensch entschied: TypeScript, SQLAlchemy, venv+pip
