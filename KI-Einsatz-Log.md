@@ -3,3 +3,5 @@
 30.11.2026 · Sprint 1 · Claude Code · US-01 Profil (API, Seite, Navigation, Tests) · [übernommen] · Mensch entschied: mit US-01 starten, Umsetzungsvorschlag freigegeben, [Abnahme erfolgt]   
  
 30.11.2026 · Sprint 1 · Claude Code · Import-Liste erstellt und danach überarbeitet · Mensch entschied: kompakte Zeilen, nur Name/Datum/Distanz/Dauer, Ergebnis soll nicht dauerhaft stehen bleiben  
+
+30.11.2026 · Sprint 1 · Claude Code · US-04/05/06 Dashboard (Berechnung, API, Seite, Tests); Regel aus US-06 an echten Läufen geprüft und verworfen · Mensch entschied: Einordnung locker/intensiv vorerst weglassen, US-04 und US-06 überarbeiten, Garmin später zusätzlich zum manuellen Upload
