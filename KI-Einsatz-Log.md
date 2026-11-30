@@ -6,4 +6,6 @@
 
 30.11.2026 · Sprint 1 · Claude Code · US-04/05/06 Dashboard (Berechnung, API, Seite, Tests); Regel aus US-06 an echten Läufen geprüft und verworfen · Mensch entschied: Einordnung locker/intensiv vorerst weglassen, US-04 und US-06 überarbeiten, Garmin später zusätzlich zum manuellen Upload  
 
-30.11.2026 · Sprint 1 · Claude Code · Klickbarer Entwurf v2 · [übernommen/angepasst] · Mensch entschied: Neugestaltung gewünscht, Designrichtung an eigener App orientiert, Reiter neu
+30.11.2026 · Sprint 1 · Claude Code · Klickbarer Entwurf v2 · [übernommen/angepasst] · Mensch entschied: Neugestaltung gewünscht, Designrichtung an eigener App orientiert, Reiter neu    
+
+30.11.2026 · Sprint 1 · Claude Code · US-13 Design, Navigation, Aktivitäten (Streckenform, Namen, Tests) · [übernommen] · Mensch entschied: Entwurf v2 nach Rückmeldungen freigegeben, Start und Coach zusammengelegt
