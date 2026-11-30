@@ -22,4 +22,9 @@ Wireframes einen möglichen MVPs
 <img width="800" height="600" alt="7 · Sonderfälle KI-Ausfall   zu wenig Daten@1x" src="https://github.com/user-attachments/assets/d0e413db-cc22-4230-8d7b-c4f276f1df34" />
 
 
+--------
+
+Design überarbeitung
+
+<img width="1600" height="500" alt="image" src="https://github.com/user-attachments/assets/8f50705f-a407-433d-905c-fbb6ff8d7698" />
 
