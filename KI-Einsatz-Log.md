@@ -8,4 +8,6 @@
 
 30.11.2026 · Sprint 1 · Claude Code · Klickbarer Entwurf v2 · [übernommen/angepasst] · Mensch entschied: Neugestaltung gewünscht, Designrichtung an eigener App orientiert, Reiter neu    
 
-31.11.2026 · Sprint 1 · Claude Code · US-13 Design, Navigation, Aktivitäten (Streckenform, Namen, Tests) · [übernommen] · Mensch entschied: Entwurf v2 nach Rückmeldungen freigegeben, Start und Coach zusammengelegt
+01.12.2026 · Sprint 1 · Claude Code · US-13 Design, Navigation, Aktivitäten (Streckenform, Namen, Tests) · [übernommen] · Mensch entschied: Entwurf v2 nach Rückmeldungen freigegeben, Start und Coach zusammengelegt  
+
+01.12.2026 · Sprint 1 · Claude Code · US-09 Empfehlung nach Regeln (Regeln, API, Seite „Heute“, Tests, Simulation) · [übernommen/angepasst] · Mensch entschied: Knöpfe statt Check-in, zuerst Regeln, KI-Auswahl (US-15) als Must
