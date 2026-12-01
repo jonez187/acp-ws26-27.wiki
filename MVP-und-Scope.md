@@ -43,7 +43,7 @@ Beispiel: Eine ausgefallene Intervalleinheit wird nicht einfach auf den nächste
  
 | Ausgeschlossen | Grund |
 |---|---|
-| Garmin-/Strava-API, automatische Synchronisierung | Aufwand für Anbindung und Authentifizierung; manueller Upload reicht für die Hypothese |
+| Garmin-/Strava-API, automatische Synchronisierung | Aufwand für Anbindung und Authentifizierung; manueller Upload reicht erstmal für die Hypothese |
 | Vollständiger adaptiver Trainingsplan | Weit über 40 h; eine einzelne nächste Einheit reicht, um den Mehrwert zu testen |
 | Radfahren, Schwimmen, Triathlon | Fokus auf die Zielgruppe Läufer*innen |
 | Wettkampfzeitprognosen | Scheingenauigkeit, kein Kernbedarf |
