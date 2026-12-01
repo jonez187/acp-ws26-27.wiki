@@ -1,7 +1,7 @@
 | | |
 |---|---|
 | **Zeitraum** | 08.12.2026 – 22.12.2026 |
-| **Geplanter Aufwand** | ca. 20 h (ohne Should-Stories) |
+| **Geplanter Aufwand** | ca. 22 h |
 | **Status** | in Planung |
 
 ## Sprintziel
@@ -23,6 +23,7 @@ Reihenfolge der Umsetzung von oben nach unten.
 | US-08 | Empfehlung an den Tag anpassen | Must | 1,5 h | [ ] | offen |
 | T-14 | KI-Anbieter auswählen | Must | 1 h | [ ] | offen |
 | US-10 | KI-Erklärung mit Fallback | Must | 3 h | [ ] | offen |
+| US-15 | Persönliche Auswahl durch die KI | Must | 2h | [ ] | offen |
 | US-11 | Feedback | Must | 1,5 h | [ ] | offen |
 | US-12 | Läufe und Daten löschen | Must | 1,5 h | [ ] | offen |
 | T-15 | Nutzertests durchführen und auswerten | Must | 2 h | [ ] | offen |
