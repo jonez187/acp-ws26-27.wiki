@@ -1,6 +1,6 @@
 | | |
 |---|---|
-| **Zeitraum** | 08.12.2026 – [TT.MM.JJJJ] |
+| **Zeitraum** | 08.12.2026 – 22.12.2026 |
 | **Geplanter Aufwand** | ca. 20 h (ohne Should-Stories) |
 | **Status** | in Planung |
 
@@ -12,7 +12,6 @@ Eine Läuferin bekommt auf Grundlage ihrer importierten Läufe eine nachvollzieh
 
 - **Grundlage:** Product Backlog, Erkenntnisse aus dem Review von Sprint 1 und die Auswertung der Interviews (T-09)
 - **Konsequenzen aus den Interviews:** [nach T-09 ergänzen]
-- **Konsequenzen aus Review und Retrospektive:** [ergänzen]
 
 ## User Stories und Aufgaben
 
