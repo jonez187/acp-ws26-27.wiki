@@ -81,26 +81,6 @@ Begründung in der App: „Gestern waren Intervalle dran. Heute reicht ein kurze
 
 Mögliche Weiterentwicklung (nicht entschieden): Die KI wählt innerhalb der von den Regeln erlaubten Einheiten aus und berücksichtigt dabei einen freien Text.
 
-## Wie der Entwurf entstanden ist
-
-Die Regeln wurden vor der Umsetzung an 10 echten Läufen einer Person und an 8 erfundenen Läufer\*innen über je 26 Wochen simuliert, jeweils mit und ohne ausgelassene Einheiten.
-
-| Gefundenes Problem | Änderung |
-|---|---|
-| Die Ø-Pace erkannte Intervalle nicht zuverlässig (Trabpausen senken den Schnitt). | Einordnung über die Zeit mit hohem Puls |
-| Lockere Läufe von 80–100 % des Medians wurden immer kürzer (40 → 22 min). | 90–110 % |
-| Wer immer 45 min läuft, bekam nie eine harte Einheit. | Mindestens 40 statt 50 min beim längsten Lauf, harte Einheit 40–45 min |
-| „Diese Woche kein langer Lauf“ traf jeden Montag zu. | „in den 6 Tagen davor“ |
-| Bei zu wenig Daten wurde trotz schlechtem Befinden ein Lauf empfohlen. | Befinden steht an erster Stelle |
-
-## Grenzen
-
-- Die Schwelle für harte Läufe beruht auf wenigen Läufen einer einzigen Person.
-- Die Einordnung ohne Puls wurde noch nicht erprobt.
-- Ohne Angabe der maximalen Herzfrequenz werden Läufe von Personen, die nie hart laufen, zu oft als hart eingestuft. Die Empfehlung wird dadurch vorsichtiger.
-- Nach einer Pause kann Regel 5 mehrere Tage hintereinander greifen, weil der Vergleichswert niedrig ist.
-- Wer nur 2 Lauftage hat, macht einen großen Teil des Umfangs im langen Lauf. Dieser wuchs in der Simulation bei Einsteiger\*innen in 26 Wochen von rund 35 auf 95 min.
-- Die Simulation zeigt, ob sich die Regeln stabil verhalten, nicht, ob die Empfehlungen sportlich gut sind.
 
 ## Änderungshistorie
 
