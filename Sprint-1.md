@@ -1,8 +1,7 @@
 | | |
 |---|---|
 | **Zeitraum** | 24.11.2026 – 08.12.2026 |
-| **Geplanter Aufwand** | 10,5 h (ohne das nachträglich ergänzte US-13) |
-| **Board** | [Link] |
+| **Geplanter Aufwand** | 11 h |
 | **Status** | läuft |
 
 ## Sprintziel
@@ -24,7 +23,7 @@ Eine Läuferin kann ihr Profil anlegen, Laufaktivitäten als FIT-Dateien importi
 | US-04 | Kennzahlen auf einen Blick | Must | 2 h | [ ] | gemergt |
 | US-06 | Laufliste | Must | 2 h | [ ] | gemergt |
 | US-05 | Wochenumfang als Diagramm | Should | 1 h | [ ] | gemergt |
-| US-13 | Neue Navigation und Aktivitäten (ergänzt) | Should | nicht geschätzt | [ ] | umgesetzt, Pull Request offen |
+| US-13 | Neue Navigation und Aktivitäten (ergänzt) | Should | 0.5h | [ ] | gemergt |
 | T-12 | Sprint Review mit Demo | – | 1 h | [ ] | offen |
 | T-13 | Retrospektive | – | 0,5 h | [ ] | offen |
 
