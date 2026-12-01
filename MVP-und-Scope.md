@@ -25,9 +25,9 @@ Beispiel: Eine ausgefallene Intervalleinheit wird nicht einfach auf den nächste
 | # | Funktion | Umfang im MVP | Sprint |
 |---|---|---|---|
 | 1 | **Nutzerprofil** | Ziel (10 km / HM / M / fitter werden), Erfahrungsniveau, Lauftage pro Woche | 1 |
-| 2 | **FIT-Import** | Mehrere Dateien; nur Laufaktivitäten; Duplikate erkennen; Status pro Datei; verständliche Fehlermeldungen | 1 |
-| 3 | **Dashboard** | Mehrere Kennzahlen, Wochenumfang als Diagramm, Laufliste mit Typ *locker/intensiv* | 1 |
-| 4 | **Check-in** | Erholungsgefühl, Skala 1–5, vor jeder Empfehlung | 2 |
+| 2 | **FIT-Import** | Mehrere Dateien; nur Laufaktivitäten; Duplikate erkennen; Status pro Datei; verständliche Fehlermeldungen; später evtl. garmin sync | 1 |
+| 3 | **Dashboard** | Mehrere Kennzahlen, Wochenumfang als Diagramm | 1 |
+| 4 | **Check-in** | Erholungsgefühl, jede Empfehlung verständlich | 2 |
 | 5 | **Regelbasierte Empfehlung** | Vier Typen: Erholung, locker, lang, intensiv – mit Dauer und Intensität | 2 |
 | 6 | **Erklärung** | „Warum?“-Box aus dem Backend + KI-Zusammenfassung; Fallback-Text bei KI-Ausfall | 2 |
 | 7 | **Feedback** | Hilfreich / nicht hilfreich + optionaler Text; wird gespeichert und ausgewertet | 2 |
@@ -38,12 +38,12 @@ Beispiel: Eine ausgefallene Intervalleinheit wird nicht einfach auf den nächste
 - Empfehlungen anhand des Feedbacks anpassen
 - Vergleich mehrerer Trainingswochen
 - Erweiterte Diagramme und Statistiken
+- Garmin Sync
 
 ## Bewusst nicht Teil des MVP
  
 | Ausgeschlossen | Grund |
 |---|---|
-| Garmin-/Strava-API, automatische Synchronisierung | Aufwand für Anbindung und Authentifizierung; manueller Upload reicht erstmal für die Hypothese |
 | Vollständiger adaptiver Trainingsplan | Weit über 40 h; eine einzelne nächste Einheit reicht, um den Mehrwert zu testen |
 | Radfahren, Schwimmen, Triathlon | Fokus auf die Zielgruppe Läufer*innen |
 | Wettkampfzeitprognosen | Scheingenauigkeit, kein Kernbedarf |
