@@ -1,89 +1,130 @@
-> **Status:** Entwurf vom 01.12.2026, noch nicht umgesetzt (US-09, US-08).
+> **Status:** Version 2 vom 01.12.2026, umgesetzt mit US-09 und US-16. „Weniger Zeit“ und „Fühl mich nicht gut“ folgen mit US-08.
 > **Heuristik, nicht wissenschaftlich validiert.** Die App ersetzt keine Trainerin, keinen Trainer und keine ärztliche Beratung.
 
 ## Grundprinzip
 
-**Die Regel entscheidet, die KI erklärt.** Das Backend bestimmt die Empfehlung nach festen Regeln. Gleiche Daten führen immer zur gleichen Empfehlung. Die KI formuliert nur die Erklärung und kann die Empfehlung nicht ändern. Ohne KI erscheint ein fester Text pro Regel.
+Der Coach lernt aus den importierten Läufen den eigenen Wochenrhythmus und empfiehlt danach die nächste Einheit. **Schutzregeln gehen immer vor.** Gleiche Daten führen immer zur gleichen Empfehlung. Die Begründung nennt die Regel und die verwendeten Läufe.
 
 ## Eingaben
 
 | Quelle | Verwendet wird |
 |---|---|
-| Importierte Läufe | Datum, Laufzeit ohne Pausen, Puls, ohne Puls das Tempo |
-| Profil | Ziel, Erfahrungsniveau, Lauftage pro Woche, maximale Herzfrequenz (optional) |
-| Knöpfe auf „Heute“ | „Weniger Zeit“, „Fühl mich nicht gut“ |
+| Importierte Läufe | Datum, Laufzeit ohne Pausen, Puls, Runden, ohne Puls das Tempo |
+| Profil | Ziel, maximale Herzfrequenz (freiwillig) |
+| Entscheidung in der App | ausgefallene Einheit nachholen oder weglassen |
 
-Die Empfehlung gilt für heute. Wer heute schon gelaufen ist, bekommt die Empfehlung für morgen.
+Lauftage und Erfahrungsniveau werden nicht abgefragt, sondern aus den Läufen abgeleitet. Die Empfehlung gilt für heute. Wer heute schon gelaufen ist, bekommt die für morgen.
 
 ## Regeln
 
-Die Regeln werden von oben nach unten geprüft, **die erste passende gewinnt**. „Tage davor“ zählt ab dem Tag vor der Empfehlung.
+Geprüft wird von oben nach unten, **die erste passende gewinnt**. „Tage davor“ zählt ab dem Tag vor der Empfehlung.
 
-| # | Bedingung | Empfehlung | Warum |
-|---|---|---|---|
-| 1 | „Fühl mich nicht gut“ | Ruhetag | Das Befinden geht vor, auch bei zu wenig Daten. |
-| 2 | weniger als 3 Läufe in den 14 Tagen davor | locker, 30–45 min (Einsteiger\*in 20–30 min), als „allgemeine Empfehlung“ gekennzeichnet | Zu wenig Daten für eine persönliche Empfehlung. |
-| 3 | geplante Lauftage in den 6 Tagen davor erreicht | Ruhetag | Das eigene Pensum ist geschafft. |
-| 4 | am Vortag hart oder lang gelaufen | locker und kurz | Nach einer belastenden Einheit folgt eine leichte. |
-| 5 | Laufzeit der 7 Tage davor über 130 % des Wochenschnitts der 3 Wochen davor (ab 28 Tagen Daten) | locker und kurz | Der Umfang ist deutlich gestiegen. |
-| 6 | Ziel Halbmarathon oder Marathon und kein langer Lauf in den 6 Tagen davor | lang | Ausdauer für das Ziel. |
-| 7 | nicht Einsteiger\*in, in den 6 Tagen davor nichts Hartes und kein unklarer Lauf, längster Lauf der 28 Tage mindestens 40 min | hart, 40–45 min | Ein Reiz pro Woche, nur wenn die Daten klar dafür sprechen. |
-| 8 | sonst | locker | Lockere Läufe sind die Grundlage. |
+| # | Bedingung | Empfehlung |
+|---|---|---|
+| 1 | „Fühl mich nicht gut“ *(folgt mit US-08)* | Ruhetag |
+| 2 | weniger als 3 Läufe in den 14 Tagen davor | locker, als „allgemein“ gekennzeichnet: 30–45 min, ohne Lauf ab 30 min in den letzten 28 Tagen 20–30 min |
+| 3 | im Rhythmus ein freier Tag | Ruhetag |
+| 4 | ohne Rhythmus oder an wechselhaften Tagen: übliche Lauftage in den 6 Tagen davor erreicht | Ruhetag |
+| 5 | am Vortag hart oder lang gelaufen *(Ausnahme: hart am Vortag und lang heute sind beide üblich)* | locker und kurz |
+| 6 | Laufzeit der 7 Tage davor über 130 % der stärksten der 3 Wochen davor (ab 28 Tagen Daten) | locker und kurz |
+| 7 | harte oder lange Einheit in den 3 Tagen davor vorgezogen | locker |
+| 8 | Ziel Halbmarathon oder Marathon, kein langer Lauf im Rhythmus und in den 6 Tagen davor: an einem üblichen Lauftag, möglichst am Wochenende | lang |
+| 9 | im Rhythmus ein harter, langer oder lockerer Tag | hart, lang oder locker |
+| 10 | ohne Rhythmus: Ziel Halbmarathon oder Marathon, kein langer Lauf in den 6 Tagen davor | lang |
+| 11 | ohne Rhythmus oder an wechselhaften Tagen: in den 6 Tagen davor nichts Hartes und kein unklarer Lauf, längster Lauf mindestens 40 min, 3 von 4 Wochen mit mindestens 2 Lauftagen, kein harter Tag im Rhythmus und am Folgetag nichts Hartes oder Langes | hart |
+| 12 | sonst | locker |
 
-### Anpassung an den Tag
+## Rhythmus
 
-- **„Weniger Zeit“:** Aus jeder Lauf-Empfehlung (Regel 2 und 4–8) wird ein lockerer Lauf von 20–30 min.
-- **„Fühl mich nicht gut“:** Es greift Regel 1. Beschwerden werden nicht gedeutet.
-- Beides gilt nur für diesen Tag und lässt sich zurücknehmen.
+- **Gewohnheit entsteht,** wenn an 2 der letzten 3 gleichen Wochentage dieselbe Art gelaufen wurde.
+- **Sie bleibt,** solange es 3 der letzten 8 sind. Sonst würde der Rhythmus mit jedem Ausfall schrumpfen.
+- **Wechselhaft** ist ein Tag, an dem mal so und mal so gelaufen wurde, oder an dem zuletzt erstmals gelaufen wurde.
+- **Ein Rhythmus ist erkannt** bei mindestens 2 festen Tagen, auf die mindestens zwei Drittel der Läufe der letzten 3 Wochen fallen.
+
+## Ausgefallene Einheiten
+
+Fehlt eine harte oder lange Einheit, schlägt der Coach bis zu 2 Tage danach vor, sie nachzuholen. Die Person entscheidet: **nachholen oder weglassen**, beides lässt sich zurücknehmen. Ohne Entscheidung bleibt die normale Empfehlung.
+
+Kein Vorschlag, wenn am nächsten Tag etwas Hartes oder Langes ansteht, am Vortag hart oder lang gelaufen wurde, der Umfang deutlich gestiegen ist oder die Einheit vorgezogen wurde.
 
 ## Arten von Einheiten
 
-| Art | Dauer | Ablauf und Intensität |
+| Art | Dauer | Ablauf |
 |---|---|---|
 | **Ruhetag** | – | kein Lauf |
-| **Locker** | 90–110 % der üblichen Dauer | gleichmäßig, man kann sich dabei unterhalten |
+| **Locker** | 90–110 % der üblichen Dauer | gleichmäßig, man kann sich unterhalten |
 | **Locker und kurz** | 60–75 % der üblichen Dauer, mindestens 20–25 min | wie locker |
-| **Lang** | 90–105 % des Richtwerts, höchstens 150 min | gleichmäßig, man kann sich dabei unterhalten |
-| **Hart** | 40–45 min | 10 min einlaufen, 5 × 3 min zügig mit 2 min Trabpause dazwischen, 10 min auslaufen |
+| **Lang** | 95–105 % des mittleren der letzten 3 langen Läufe, mindestens ab der Grenze für „lang“, höchstens 150 min | gleichmäßig, man kann sich unterhalten |
+| **Hart** | Intervalle plus je 10 min Ein- und Auslaufen | wie die zuletzt erkannten Intervalle, sonst 5 × 3 min mit 2 min Trabpause |
 
-- **Übliche Dauer** = Median der Laufzeiten der 28 Tage davor, begrenzt auf 25–75 min.
-- **Richtwert** = längster Lauf der 28 Tage davor, mindestens 1,2 × Median, höchstens 150 min.
-- **Rundung:** auf 5 min, beim langen Lauf die untere Grenze immer aufwärts. Die Spanne umfasst mindestens 5 min.
-- **Tempovorgaben** gibt es im MVP nicht.
+- **Steigerung:** Nur der lange Lauf wächst, höchstens langsam und nicht jede Woche. Intervalle werden nicht gesteigert.
+- **Übliche Dauer:** Median der letzten 28 Tage ohne harte Läufe und ohne den längsten einer Woche, wenn er heraussticht. Für die Empfehlung begrenzt auf 20–75 min.
+- **Übliche Lauftage:** stärkste der letzten 4 Wochen, 2 bis 6.
+- **Der erste lange Lauf** dauert 100–110 % der Grenze für „lang“.
+- **Rundung** auf 5 min, beim langen Lauf die untere Grenze aufwärts. Tempovorgaben gibt es nicht.
 
 ## Einordnung der Läufe
 
-**Hart**
-- Mit Puls: mindestens 15 % der Zeit über 90 % der maximalen Herzfrequenz. Diese kommt aus dem Profil, sonst gilt der höchste gemessene Wert.
-- Ohne Puls: Die schnellsten 2 Minuten sind mindestens 10 % schneller als die Median-Pace der 28 Tage bis zu diesem Lauf.
+**Hart**, wenn eines davon zutrifft:
+1. **Intervalle in den Runden:** mindestens 2 ähnlich lange schnelle Abschnitte mit ähnlich langen, im Mittel mindestens 20 % langsameren Pausen.
+2. **Puls:** mindestens 15 % der Zeit über 85 % der maximalen Herzfrequenz. Der Puls muss für mindestens die Hälfte der Zeit vorliegen.
+3. **Tempo, nur wenn der Puls nichts aussagt:** Die schnellsten 2 Minuten sind mindestens 10 % schneller als die Median-Pace der 28 Tage bis zu diesem Lauf (mindestens 3 Läufe).
 
-**Lang:** mindestens 90 % des Richtwerts.
+**Maximale Herzfrequenz:** aus dem Profil, sonst der höchste mindestens 10 Sekunden gehaltene Wert. Er gilt nur, wenn er mindestens 20 % über dem üblichen Puls liegt. Wer nie hart läuft, erreicht sein Maximum nicht.
 
-**Unklar:** Die Daten reichen für die Einordnung „hart“ nicht aus, z. B. kein Puls und weniger als 3 Läufe in 28 Tagen. Im Zweifel empfiehlt die App nichts Hartes.
+**Lang:** ab dem 1,2-Fachen der üblichen Dauer (mindestens 24, höchstens 140 min). Harte Läufe erst ab dem 1,25-Fachen dieser Grenze.
+
+**Unklar:** Die Daten reichen nicht aus. Im Rhythmus zählt der Lauf als locker.
 
 ## Beispiel (erfundene Daten)
 
-Profil: Halbmarathon, Fortgeschritten, 4 Lauftage. Empfehlung für Donnerstag. In den 28 Tagen davor: übliche Dauer 45 min, längster Lauf 70 min. Letzte Läufe: Samstag 70 min (lang), Dienstag 45 min locker, Mittwoch 43 min Intervalle (hart).
+Üblich: Dienstag locker, Mittwoch 4 × 4 min, Samstag lang (75 min). Am Mittwoch fällt der Lauf aus.
 
-1. Befinden gut → Regel 1 greift nicht.
-2. Genug Läufe → Regel 2 greift nicht.
-3. 3 von 4 Lauftagen in den 6 Tagen davor → Regel 3 greift nicht.
-4. Gestern hart → **Regel 4: locker und kurz, 25–35 min**
+- **Donnerstag:** Ruhetag, dazu der Vorschlag, die Intervalle nachzuholen.
+- **Freitag:** Ruhetag ohne Vorschlag, denn am Samstag kommt der lange Lauf.
+- **Samstag:** langer Lauf, 75–80 min.
 
-Begründung in der App: „Gestern waren Intervalle dran. Heute reicht ein kurzer, lockerer Lauf.“
+## Rolle der KI (geplant)
 
-## Rolle der KI
+- **US-10:** Die KI erklärt die Empfehlung in 3–4 Sätzen und kann sie nicht ändern.
+- **US-15:** Die Regeln legen fest, was erlaubt ist, die KI wählt darin aus und berücksichtigt einen freien Text. Ohne KI oder bei ungültiger Antwort gilt die Regel.
+- **Sie bekommt nie** Dateien, Messpunkte, Orte oder Namen.
 
-- **Bekommt:** Empfehlung, Regel, Begründungsfakten und zusammengefasste Kennzahlen, Ziel und Niveau.
-- **Bekommt nie:** Dateien, Messpunkte, Orte, Namen.
-- **Liefert:** eine Erklärung in 3–4 Sätzen, als „KI-generiert“ gekennzeichnet.
-- **Prüfung:** Enthält der Text Zahlen, die nicht übergeben wurden, erscheint der feste Text der Regel. Das gilt auch bei Fehlern, ohne Schlüssel oder nach 10 Sekunden.
+## Wie die Regeln entstanden sind
 
-Mögliche Weiterentwicklung (nicht entschieden): Die KI wählt innerhalb der von den Regeln erlaubten Einheiten aus und berücksichtigt dabei einen freien Text.
+**Version 1** wurde an 10 Läufen einer Person und an erfundenen Läufer\*innen simuliert. Nach der ersten Nutzung mit 16 Läufen zeigte der Rückblick Schwächen, daraus entstand **Version 2**:
 
+| Beobachtung | Änderung |
+|---|---|
+| Schwellentraining (Intervalle mit 6 und 8 min) galt als locker. | 85 statt 90 % der maximalen HF, dazu Erkennung über Runden |
+| Lange Läufe von 74 und 77 min galten als locker, weil einer mit 92 min der Maßstab war. | Vergleich mit der üblichen Dauer |
+| Nach einer Pause empfahl der Coach zwei Wochen lang fast täglich „kurz“. | Vergleich mit der stärksten Woche statt mit dem Schnitt |
+| Der Wochentag spielte keine Rolle. | Rhythmus lernen |
+| Alle bekamen dieselben Intervalle. | Struktur aus den eigenen Runden |
+
+Version 2 wurde an 6 erfundenen Läufer\*innen über 26 Wochen mit 0, 25 und 40 % ausgefallenen Einheiten simuliert:
+
+| Gefundenes Problem | Änderung |
+|---|---|
+| Bei 25 % Ausfall schrumpfte das Training von 180 auf 67 min pro Woche. | längeres Gedächtnis für Gewohnheiten (3 von 8) |
+| Lockere Läufe wurden langsam kürzer. | Der längste der Woche zählt nur dann nicht mit, wenn er heraussticht. |
+| Kurze harte Läufe galten als lang. | eigene Grenze für harte Läufe |
+| Wer nie hart läuft, hätte fast nur „harte“ Läufe gehabt. | Der gemessene Höchstwert gilt nur mit deutlichem Abstand zum üblichen Puls. |
+
+## Grenzen
+
+- Die Schwellenwerte sind an den Läufen einer Person mit sehr regelmäßigem Training entwickelt. Dass sie dort passen, ist kein unabhängiger Beleg.
+- Was man gewohnt ist, ist nicht automatisch gutes Training. Wer nur locker läuft, bekommt keine harten Einheiten dazu.
+- Der Coach braucht etwa zwei Wochen, um einen Rhythmus zu erkennen. Bis dahin ist er eher zu vorsichtig.
+- Wer den Wochentag wechselt, bekommt einige Wochen lang beide Tage empfohlen.
+- Intervalle werden nur erkannt, wenn die Uhr sie als Runden speichert. GPX-Dateien enthalten keine Runden.
+- Fehlt ein Lauf im Import, hält der Coach die Einheit für ausgefallen.
+- Wer 40 % der Einheiten auslässt, dessen Empfehlungen werden mit der Zeit kleiner.
 
 ## Änderungshistorie
 
 | Datum | Änderung | Begründung |
 |---|---|---|
 | 01.12.2026 | Erste Fassung | Vorbereitung von US-09 |
+| 01.12.2026 | Untergrenze der üblichen Dauer 20 statt 25 min | Bei sehr kurzen Läufen war der lange Lauf kürzer als der lockere. |
+| 01.12.2026 | Version 2 (US-16) | Rückmeldung aus der ersten Nutzung und Rückblick auf eigene Läufe |
