@@ -1,4 +1,4 @@
-> **Status:** Version 2 vom 01.12.2026, umgesetzt mit US-09 und US-16. „Weniger Zeit“ und „Fühl mich nicht gut“ folgen mit US-08.
+> **Status:** Version 2 vom 01.12.2026, umgesetzt mit US-09 und US-16 und US-08. .
 > **Heuristik, nicht wissenschaftlich validiert.** Die App ersetzt keine Trainerin, keinen Trainer und keine ärztliche Beratung.
 
 ## Grundprinzip
