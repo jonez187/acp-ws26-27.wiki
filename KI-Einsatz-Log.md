@@ -10,4 +10,6 @@
 
 01.12.2026 · Sprint 1 · Claude Code · US-13 Design, Navigation, Aktivitäten (Streckenform, Namen, Tests) · [übernommen] · Mensch entschied: Entwurf v2 nach Rückmeldungen freigegeben, Start und Coach zusammengelegt  
 
-01.12.2026 · Sprint 1 · Claude Code · US-09 Empfehlung nach Regeln (Regeln, API, Seite „Heute“, Tests, Simulation) · [übernommen/angepasst] · Mensch entschied: Knöpfe statt Check-in, zuerst Regeln, KI-Auswahl (US-15) als Must
+01.12.2026 · Sprint 1 · Claude Code · US-09 Empfehlung nach Regeln (Regeln, API, Seite „Heute“, Tests, Simulation) · [übernommen/angepasst] · Mensch entschied: Knöpfe statt Check-in, zuerst Regeln, KI-Auswahl (US-15) als Must  
+
+02.12.2026 · Sprint 1 · Claude Code · US-08 Anpassung an den Tag (Regeln, API, Knöpfe, Tests) · [übernommen/angepasst] · Mensch entschied: Knöpfe statt Check-in, eigene Story US-17 für harte Einheiten
