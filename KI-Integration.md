@@ -36,11 +36,14 @@ Deshalb zählt vor allem der Datenschutz. Die Limits sind zweitrangig, denn pro 
 - Im Groq-Konto Zero Data Retention einschalten (Data Controls).
 - Die Einwilligung in US-15 nennt Groq und die USA. Testpersonen müssen mindestens 18 sein.
 
-Entscheidung des Teams: [ ]
-
-## Beim Einrichten noch prüfen
-- Die Limits des Free-Plans im Konto nachsehen (Settings → Limits) und hier eintragen.
-- Ob für das Konto eine Kreditkarte nötig ist. Das steht auf keiner der gelesenen Seiten.
+## Test (07.12.2026, ausgedachte Daten, je 3 Empfehlungen)
+- Freigeschaltet im Free-Plan: gpt-oss-120b, gpt-oss-20b, qwen3.8-27b (kein Llama).
+- Limits laut API: 1000 Anfragen pro Tag, 8000 Tokens pro Minute. Eine Erklärung braucht 150–530 Tokens.
+- Antwortzeit: 0,4–1,1 s.
+- gpt-oss-120b: gutes Deutsch, einmal „am kommenden Mittwoch“ statt heute.
+- gpt-oss-20b: holpriger, erfindet einmal eine Begründung.
+- qwen3.8-27b: natürlichstes Deutsch, aber nur Preview.
+- Entscheidung: Groq mit gpt-oss-120b, Modell über `.env` austauschbar. Global ZDR ist eingeschaltet.
 
 ## Quellen (abgerufen am 07.12.2026)
 - [G1] https://ai.google.dev/gemini-api/terms (leitet weiter auf aistudio.google.com/docs/terms), gültig ab 23.03.2026
