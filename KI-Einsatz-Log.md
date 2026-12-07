@@ -16,4 +16,6 @@
 
 02.12.2026 · Sprint 2 · Claude Code · US-17 harte Einheiten (Angebot, Stufen, Wechsel, gemerkte Intervalle, Tests, Simulation) · [übernommen/angepasst] · Mensch entschied: Angebot statt Vorschrift, Schwelle und VO2max im Wechsel, sanfter Einstieg bis 3×8, Vorlage 4×4, Regel 11 mit denselben Stufen  
 
-07.12.2026 · Sprint 2 · Claude Code · Tests von 725 auf 467 Fälle reduziert, mit 437 eingebauten Fehlern vorher und nachher geprüft · [übernommen] · Mensch entschied: Tests reduzieren
+07.12.2026 · Sprint 2 · Claude Code · Tests von 725 auf 467 Fälle reduziert, mit 437 eingebauten Fehlern vorher und nachher geprüft · [übernommen] · Mensch entschied: Tests reduzieren  
+
+07.12.2026 · Sprint 2 · Claude Code · T-14 KI-Anbieter verglichen (Gemini, Groq, OpenRouter, Ollama; offizielle Quellen) · [übernommen/angepasst] · Mensch entschied: Anbieter
