@@ -1,7 +1,7 @@
 | | |
 |---|---|
 | **Zeitraum** | 08.12.2026 – 22.12.2026 |
-| **Geplanter Aufwand** | ca. 22 h |
+| **Geplanter Aufwand** | ca. 24,5 h |
 | **Status** | in Planung |
 
 ## Sprintziel
@@ -31,8 +31,10 @@ Reihenfolge der Umsetzung von oben nach unten.
 | T-17 | Dokumentation | Must | 1 h | [ ] | offen |
 | T-18 | Sprint Review mit Demo | – | 1 h | [ ] | offen |
 | T-19 | Retrospektive | – | 0,5 h | [ ] | offen |
-| US-14 | Fortschritt | Should | [ ] | [ ] | nur bei freier Zeit |
-| US-07 | Aktivität im Detail | Should | [ ] | [ ] | nur bei freier Zeit |
+| US-14 | Fortschritt | Should | [0,5] | [ ] | offen |
+| US-07 | Aktivität im Detail | Should | [0,5] | [ ] | offen |
+| US-07 | Animationen für Rückmeldung | Should | [ 0,5] | [ ] | nur bei freier Zeit |
+
 
 Akzeptanzkriterien stehen in den jeweiligen Issues, die Regeln auf der Seite [[Trainingslogik]].
 
