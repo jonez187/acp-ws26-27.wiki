@@ -1,6 +1,6 @@
 
 > **Stand:** 08.12.2026, umgesetzt mit US-10 und US-15. Beide Funktionen sind in der App als **Beta** gekennzeichnet.
-> Warum Groq: siehe [[KI-Anbieter]] (T-14). Die Regeln stehen auf [[Trainingslogik]].
+> Warum Groq: siehe [[KI-Integration]] (T-14). Die Regeln stehen auf [[Trainingslogik]].
 
 ## Grundprinzip
 
