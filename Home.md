@@ -34,7 +34,6 @@ Das Ziel ist es, Läufer*innen dabei zu unterstützen, ihren Trainingsfortschrit
 - [[Datenmodell und FIT-Import]]  
 - [[Trainingslogik]]
 - [[KI-Integration]]
-- [[Testkonzept]]  
 
 ### 04 · User Research  
 
