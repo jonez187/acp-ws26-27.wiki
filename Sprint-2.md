@@ -33,7 +33,7 @@ Reihenfolge der Umsetzung von oben nach unten.
 | T-19 | Retrospektive | – | 0,5 h | [ ] | offen |
 | US-14 | Fortschritt | Should | [0,5] | [ ] | offen |
 | US-07 | Aktivität im Detail | Should | [0,5] | [ ] | offen |
-| US-07 | Animationen für Rückmeldung | Should | [ 0,5] | [ ] | nur bei freier Zeit |
+| US-18 | Animationen für Rückmeldung | Should | [ 0,5] | [ ] | nur bei freier Zeit |
 
 
 Akzeptanzkriterien stehen in den jeweiligen Issues, die Regeln auf der Seite [[Trainingslogik]].
