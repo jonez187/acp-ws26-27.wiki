@@ -2,7 +2,7 @@
 |---|---|
 | **Zeitraum** | 08.12.2026 – 22.12.2026 |
 | **Geplanter Aufwand** | ca. 24,5 h |
-| **Status** | in Planung |
+| **Status** | in Progress|
 
 ## Sprintziel
 
