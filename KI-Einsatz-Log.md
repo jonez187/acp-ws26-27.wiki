@@ -18,4 +18,6 @@
 
 07.12.2026 · Sprint 2 · Claude Code · Tests von 725 auf 467 Fälle reduziert, mit 437 eingebauten Fehlern vorher und nachher geprüft · [übernommen] · Mensch entschied: Tests reduzieren  
 
-07.12.2026 · Sprint 2 · Claude Code · T-14 KI-Anbieter verglichen (Gemini, Groq, OpenRouter, Ollama; offizielle Quellen) · [übernommen/angepasst] · Mensch entschied: Anbieter
+07.12.2026 · Sprint 2 · Claude Code · T-14 KI-Anbieter verglichen (Gemini, Groq, OpenRouter, Ollama; offizielle Quellen) · [übernommen/angepasst] · Mensch entschied: Anbieter  
+
+08.12.2026 · Sprint 2 · Claude Code · US-15 Persönliche Auswahl durch die KI (erlaubte Einheiten, Prüfung, Einwilligung, Hinweisfeld, freier Tag auf Wunsch, neue Warum-Darstellung, Tests) und Wiki „KI im Coach“ · [übernommen/angepasst] · Mensch entschied: Textfeld aufklappbar, Spielraum mit Verstand, Text zusätzlich zu den Knöpfen, einmal einwilligen und Text nur für den Tag, Beta, kurzer Lauf am freien Tag
