@@ -26,6 +26,7 @@ Das Ziel ist es, Läufer*innen dabei zu unterstützen, ihren Trainingsfortschrit
 - [[Sprint 0]]  
 - [[Sprint 1]]  
 - [[Sprint 2]]  
+- [[Sprint 3]]
 - [[Reviews und Retrospektiven]]  
 
 ### 03 · Technical  
