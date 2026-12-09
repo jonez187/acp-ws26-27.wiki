@@ -20,4 +20,6 @@
 
 07.12.2026 · Sprint 2 · Claude Code · T-14 KI-Anbieter verglichen (Gemini, Groq, OpenRouter, Ollama; offizielle Quellen) · [übernommen/angepasst] · Mensch entschied: Anbieter  
 
-08.12.2026 · Sprint 2 · Claude Code · US-15 Persönliche Auswahl durch die KI (erlaubte Einheiten, Prüfung, Einwilligung, Hinweisfeld, freier Tag auf Wunsch, neue Warum-Darstellung, Tests) und Wiki „KI im Coach“ · [übernommen/angepasst] · Mensch entschied: Textfeld aufklappbar, Spielraum mit Verstand, Text zusätzlich zu den Knöpfen, einmal einwilligen und Text nur für den Tag, Beta, kurzer Lauf am freien Tag
+08.12.2026 · Sprint 2 · Claude Code · US-15 Persönliche Auswahl durch die KI (erlaubte Einheiten, Prüfung, Einwilligung, Hinweisfeld, freier Tag auf Wunsch, neue Warum-Darstellung, Tests) und Wiki „KI im Coach“ · [übernommen/angepasst] · Mensch entschied: Textfeld aufklappbar, Spielraum mit Verstand, Text zusätzlich zu den Knöpfen, einmal einwilligen und Text nur für den Tag, Beta, kurzer Lauf am freien Tag  
+
+09.12.2026 · Sprint 2 · Claude Code · US-07 Aktivität im Detail (eigene Seite, Strecke ohne Kartendienst, Verläufe Puls/Pace/Höhe/Kadenz, Splits und Intervalle, Höhenmeter und Ø Kadenz von der Uhr, Ergänzen beim erneuten Import, Umbenennen auf der Detailseite, Suche nach Name und Datum, Tests) · Mensch entschied: eigene Seite, Verläufe zum Umschalten, Kilometer und Runden, Suche nach Name und Datum, Umbenennen nur auf der Detailseite, Kadenz und Höhenmeter dazu, Werte der Uhr verwenden, echte Karte erst später und nur auf Wunsch (neues Issue erstellt)  
