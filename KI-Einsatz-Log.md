@@ -24,4 +24,6 @@
 
 09.12.2026 · Sprint 2 · Claude Code · US-07 Aktivität im Detail (eigene Seite, Strecke ohne Kartendienst, Verläufe Puls/Pace/Höhe/Kadenz, Splits und Intervalle, Höhenmeter und Ø Kadenz von der Uhr, Ergänzen beim erneuten Import, Umbenennen auf der Detailseite, Suche nach Name und Datum, Tests) · Mensch entschied: eigene Seite, Verläufe zum Umschalten, Kilometer und Runden, Suche nach Name und Datum, Umbenennen nur auf der Detailseite, Kadenz und Höhenmeter dazu, Werte der Uhr verwenden, echte Karte erst später und nur auf Wunsch (neues Issue erstellt)   
 
-09.12.2026 · Sprint 2 · Claude Code · US-11 Feedback einmal pro Tag unter der Empfehlung (Tabelle, Endpunkt, Ja/Nein mit optionalem Text, Tests) · [angepasst] · Mensch entschied: einmal pro Tag statt pro Empfehlung, unter der Karte statt darin, kein Ändern nach dem Senden, kein CSV-Export, Hinweistext nicht speichern
+09.12.2026 · Sprint 2 · Claude Code · US-11 Feedback einmal pro Tag unter der Empfehlung (Tabelle, Endpunkt, Ja/Nein mit optionalem Text, Tests) · [angepasst] · Mensch entschied: einmal pro Tag statt pro Empfehlung, unter der Karte statt darin, kein Ändern nach dem Senden, kein CSV-Export, Hinweistext nicht speichern  
+
+11.12.2026 · Sprint 2 · Claude Code · US-12 Löschen (Lauf auf der Detailseite, alle Daten im Profil, Rückfrage, secure_delete, Tests mit Prüfung der Datenbankdatei) · [übernommen] · Mensch entschied: Löschen nach Rückfrage, gelöschte Läufe wieder importierbar
