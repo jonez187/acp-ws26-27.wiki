@@ -26,4 +26,6 @@
 
 09.12.2026 · Sprint 2 · Claude Code · US-11 Feedback einmal pro Tag unter der Empfehlung (Tabelle, Endpunkt, Ja/Nein mit optionalem Text, Tests) · [angepasst] · Mensch entschied: einmal pro Tag statt pro Empfehlung, unter der Karte statt darin, kein Ändern nach dem Senden, kein CSV-Export, Hinweistext nicht speichern  
 
-11.12.2026 · Sprint 2 · Claude Code · US-12 Löschen (Lauf auf der Detailseite, alle Daten im Profil, Rückfrage, secure_delete, Tests mit Prüfung der Datenbankdatei) · [übernommen] · Mensch entschied: Löschen nach Rückfrage, gelöschte Läufe wieder importierbar
+11.12.2026 · Sprint 2 · Claude Code · US-12 Löschen (Lauf auf der Detailseite, alle Daten im Profil, Rückfrage, secure_delete, Tests mit Prüfung der Datenbankdatei) · [übernommen] · Mensch entschied: Löschen nach Rückfrage, gelöschte Läufe wieder importierbar  
+
+13.12.2026 · Sprint 2 · Claude Code · US-14 Fortschritt (Endpunkt, Höhenmeter pro Lauf, Wochenkarte mit Läufen pro Tag und Tooltip, Verlauf in km mit Achse und Monaten, Zurück zu Fortschritt, altes Dashboard entfernt) und Fehler „lang“ nach nur harten Läufen behoben · [angepasst] · Mensch entschied: nur km im Verlauf, keine Kalenderwochen, Monate an der x-Achse, Klick auf Lauf öffnet ihn, Regel für lange Läufe muss auch bei unregelmäßigem Laufen stimmen
