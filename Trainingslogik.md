@@ -82,7 +82,7 @@ Kein Vorschlag, wenn am nächsten Tag etwas Hartes oder Langes ansteht, am Vorta
 
 **Maximale Herzfrequenz:** aus dem Profil, sonst der höchste mindestens 10 Sekunden gehaltene Wert. Er gilt nur, wenn er mindestens 20 % über dem üblichen Puls liegt. Wer nie hart läuft, erreicht sein Maximum nicht.
 
-**Lang:** ab dem 1,2-Fachen der üblichen Dauer (mindestens 24, höchstens 140 min). Harte Läufe erst ab dem 1,25-Fachen dieser Grenze.
+**Lang:** ab dem 1,2-Fachen der üblichen Dauer der Läufe, die nicht hart waren. Diese Grenze liegt mindestens bei 24 und höchstens bei 140 min. Ein Lauf ab 140 min ist also immer lang. Gibt es in den 4 Wochen davor keine solchen Läufe, gilt die Grenze von 140 min.  
 
 **Unklar:** Die Daten reichen nicht aus. Im Rhythmus zählt der Lauf als locker.
 
