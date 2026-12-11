@@ -32,7 +32,6 @@ Das Ziel ist es, Läufer*innen dabei zu unterstützen, ihren Trainingsfortschrit
 ### 03 · Technical  
 
 - [[Systemarchitektur]]  
-- [[Datenmodell und FIT-Import]]  
 - [[Trainingslogik]]
 - [[KI-Integration]]
 - [[KI im Coach]]  
