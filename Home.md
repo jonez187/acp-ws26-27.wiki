@@ -35,7 +35,8 @@ Das Ziel ist es, Läufer*innen dabei zu unterstützen, ihren Trainingsfortschrit
 - [[Datenmodell und FIT-Import]]  
 - [[Trainingslogik]]
 - [[KI-Integration]]
-- [[KI im Coach]]
+- [[KI im Coach]]  
+- [[T-20 Garmin Zugang]]
 
 ### 04 · User Research  
 
