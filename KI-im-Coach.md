@@ -113,7 +113,7 @@ Das Backend prüft jede Antwort, bevor die App sie zeigt:
 
 **Log** (Konsole des Backends, keine Datei): Bei Fehlern stehen dort die Art des Fehlers und die Meldung von Groq, ohne Schlüssel und ohne Inhalt. Bei einer unbrauchbaren Wahl stehen dort zusätzlich die ersten 300 Zeichen der Antwort.
 
-**Bei Groq:** Laut Vertrag trainiert Groq nicht mit den Eingaben. Mit Zero Data Retention werden Ein- und Ausgaben nicht gespeichert. Die Nutzung ist erst ab 18 erlaubt. Quellen: [[KI-Anbieter]].
+**Bei Groq:** Laut Vertrag trainiert Groq nicht mit den Eingaben. Mit Zero Data Retention werden Ein- und Ausgaben nicht gespeichert. Die Nutzung ist erst ab 18 erlaubt.
 
 **Für die Nutzertests:**
 
