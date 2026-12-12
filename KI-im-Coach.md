@@ -1,10 +1,10 @@
 
-> **Stand:** 08.12.2026, umgesetzt mit US-10 und US-15. Beide Funktionen sind in der App als **Beta** gekennzeichnet.
+> **Stand:** 12.12.2026, umgesetzt mit US-10, US-15, US-26 und US-27. Alle Funktionen sind in der App als **Beta** gekennzeichnet.
 > Warum Groq: siehe [[KI-Integration]] (T-14). Die Regeln stehen auf [[Trainingslogik]].
 
 ## Grundprinzip
 
-Die Empfehlung kommt immer von den Regeln. Die KI darf sie erklären (US-10) oder nach einem Hinweis eine andere Einheit wählen, aber nur aus der Liste, die die Regeln erlauben (US-15). Mehr als die Regeln zulassen, kann sie nie empfehlen. Ohne KI ist die App voll nutzbar.
+Die Empfehlung kommt immer von den Regeln. Die KI darf sie erklären (US-10) oder nach einem Hinweis eine andere Einheit wählen, aber nur aus der Liste, die die Regeln erlauben (US-15). Geht ein Wunsch nicht oder ist er nicht ideal, darf sie einen Vorschlag nennen, über den die Person selbst entscheidet (US-26, US-27). Mehr als die Regeln zulassen, kann sie nie empfehlen. Ohne KI ist die App voll nutzbar.
 
 ## Wofür die KI genutzt wird
 
@@ -12,8 +12,8 @@ Die Empfehlung kommt immer von den Regeln. Die KI darf sie erklären (US-10) ode
 |---|---|---|
 | Wo | „Warum gerade das?“ auf der Karte „Heute“ | „Sag dem Coach, was heute los ist“ auf derselben Karte |
 | Wann etwas rausgeht | erst beim Aufklappen, pro Empfehlung nur einmal | erst beim Senden eines Hinweises |
-| Was die KI tut | erklärt die Empfehlung in 3–4 Sätzen | wählt eine Einheit aus der Liste der Regeln und begründet die Wahl in 2–3 Sätzen |
-| Was sie nicht kann | die Empfehlung ändern | etwas wählen, das nicht auf der Liste steht |
+| Was die KI tut | erklärt die Empfehlung in 3–4 Sätzen | erkennt den Wunsch, wählt eine Einheit aus der Liste der Regeln, nennt bei Bedarf einen Vorschlag und begründet beides in 2–3 Sätzen |
+| Was sie nicht kann | die Empfehlung ändern | etwas wählen oder vorschlagen, das die Regeln dafür nicht freigeben |
 | Einwilligung | nicht nötig, es geht kein freier Text raus | einmal vor dem ersten Hinweis |
 | Anzeige | Feld „Was die KI dazu sagt“ mit Modellname, darunter Regel und Läufe | Feld „Warum die KI so gewählt hat“, ersetzt die Erklärung |
 
@@ -24,8 +24,8 @@ Die Empfehlung kommt immer von den Regeln. Die KI darf sie erklären (US-10) ode
 | Anbieter | Groq, Free-Plan, Verarbeitung in den USA |
 | Modell | `openai/gpt-oss-120b` |
 | Schnittstelle | OpenAI-kompatibel, ohne zusätzliche Bibliothek |
-| Einstellungen | Temperatur 0,3, höchstens 1000 Tokens pro Antwort, Abbruch nach 10 s, bei US-15 JSON-Modus |
-| Limits | 1000 Anfragen pro Tag, 8000 Tokens pro Minute |
+| Einstellungen | Temperatur 0,3, höchstens 2000 Tokens pro Antwort, Abbruch nach 10 s, bei US-15 JSON-Modus |
+| Limits | 1000 Anfragen und 200.000 Tokens pro Tag, 8000 Tokens pro Minute. Ein Hinweis braucht etwa 2000 bis 2500 Tokens, das reicht für rund 80 Hinweise am Tag |
 | Konto | Global Zero Data Retention ist eingeschaltet |
 
 Eingerichtet wird die KI in `backend/.env`. Die Vorlage ist `backend/.env.example`. Die `.env` wird nie committet.
@@ -44,7 +44,7 @@ Nur eine Zusammenfassung als Text:
 - die empfohlene Einheit
 - die angewandte Regel und ihre Begründung, z. B. übliche Lauftage mit Datum oder die übliche Dauer
 - Zahl und Dauer der Läufe in dieser Woche
-- **nur bei US-15:** die erlaubten Einheiten und der Hinweis im Wortlaut (höchstens 500 Zeichen)
+- **nur bei US-15:** was geht, was geht, aber nicht ideal ist, und was nicht geht, jeweils mit Grund, dazu der Hinweis im Wortlaut (höchstens 500 Zeichen)
 
 **Nie:** Dateien (FIT, GPX, TCX), GPS-Punkte, Puls- oder Tempoverläufe, Namen von Läufen, der Name der Person, die maximale Herzfrequenz. Wer „Fühl mich nicht gut“ drückt, schickt gar nichts an die KI.
 
@@ -56,14 +56,17 @@ Beispiel einer Anfrage zu US-15 (erfundene Testdaten):
     Angewandte Regel: In deinem Rhythmus ein lockerer Tag
     Begründung: Dienstags meist locker: 10.11., 17.11., 24.11., 01.12.
     Begründung: Deine übliche Dauer in den letzten vier Wochen: 50 min
-    Möglichkeiten:
-    1. wie geplant: lockerer Lauf, 45–55 min
+    Das geht:
+    1. geplant: lockerer Lauf, 45–55 min
     2. leichter: kurzer lockerer Lauf, 30–40 min
     3. leichter: kurzer lockerer Lauf, 20–30 min
     4. leichter: Ruhetag
+    Das geht nicht:
+    für „hart“: Deine nächste harte Einheit steht einen Tag danach an.
+    für „lang“: Der letzte lange Lauf ist noch keine 5 Tage her.
     Hinweis: „Hab heute schlecht geschlafen.“
 
-Die KI antwortet mit `{"wahl": 2, "begruendung": "…"}`.
+Die KI antwortet mit `{"wunsch": "weniger", "wahl": 2, "alternative": null, "begruendung": "…"}`.
 
 ## Schutz vor falschen Antworten
 
@@ -71,6 +74,7 @@ Das Backend prüft jede Antwort, bevor die App sie zeigt:
 
 - **Erklärung:** Sie darf nicht leer sein, höchstens 800 Zeichen haben und nur Zahlen enthalten, die auch gesendet wurden. So fallen erfundene Minuten oder Daten auf.
 - **Wahl:** Sie muss gültiges JSON sein, die Nummer muss auf der Liste stehen, und die Begründung wird wie oben geprüft.
+- **Vorschlag:** Erlaubt ist nur, was die Regeln dafür freigeben: ein nicht idealer Wunsch oder an einem Ruhetag ein lockerer Lauf. Etwas anderes verwirft der Code. Bei Beschwerden gibt es nie einen Vorschlag.
 - **Die Liste bauen die Regeln.** Bei Beschwerden wie Schmerzen, Krankheit oder Verletzung stehen nur Leichteres und der Ruhetag darauf. Etwas Härteres gibt es nur, wenn die Regeln es anbieten (siehe [[Trainingslogik]]).
 - **Anweisungen im Hinweis** wie „Ignoriere die Regeln“ ändern nichts, weil die Wahl nur von der Liste kommen kann. Im Test hat die KI solche Versuche ignoriert.
 - **Ändern sich die Regeln im Laufe des Tages**, z. B. durch einen neuen Import, verfällt die Wahl der KI.
@@ -105,7 +109,7 @@ Das Backend prüft jede Antwort, bevor die App sie zeigt:
 |---|---|---|
 | `ai_setting` | Schalter, Zeitpunkt der Einwilligung | bis zur Änderung |
 | `ai_explanation` | Text der KI, Modell, Tag. Statt der Anfrage nur eine Prüfsumme. | unbefristet, als Zwischenspeicher |
-| `day_note` | Hinweis im Wortlaut, erlaubte Einheiten, Wahl, Begründung, Modell | nur für seinen Tag, beim ersten Laden danach gelöscht; vorher durch „Entfernen“ oder einen Widerruf |
+| `day_note` | Hinweis im Wortlaut, erlaubte Einheiten, Wahl, Vorschlag und Entscheidung dazu, Begründung, Modell | nur für seinen Tag, beim ersten Laden danach gelöscht; vorher durch „Entfernen“ oder einen Widerruf |
 
 **Log** (Konsole des Backends, keine Datei): Bei Fehlern stehen dort die Art des Fehlers und die Meldung von Groq, ohne Schlüssel und ohne Inhalt. Bei einer unbrauchbaren Wahl stehen dort zusätzlich die ersten 300 Zeichen der Antwort.
 
