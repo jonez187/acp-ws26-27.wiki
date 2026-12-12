@@ -33,7 +33,7 @@ Das Ziel ist es, Läufer*innen dabei zu unterstützen, ihren Trainingsfortschrit
 
 - [[Systemarchitektur]]  
 - [[Trainingslogik]]
-- [[KI-Integration]]
+- [[KI-Anbieter]]
 - [[KI im Coach]]  
 - [[T-20 Garmin Zugang]]
 
