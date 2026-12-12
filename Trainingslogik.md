@@ -1,9 +1,9 @@
-> **Status:** Version 2.1 vom 02.12.2026, umgesetzt mit US-09, US-16 und US-08. Harte Einheiten als Angebot folgen mit US-17 (siehe unten, „Geplant“).
+> **Status:** Version 3 vom 12.12.2026, umgesetzt mit US-09, US-16, US-08, US-17, US-15, US-26 und US-27.
 > **Heuristik, nicht wissenschaftlich validiert.** Die App ersetzt keine Trainerin, keinen Trainer und keine ärztliche Beratung.
 
 ## Grundprinzip
 
-Der Coach lernt aus den importierten Läufen den eigenen Wochenrhythmus und empfiehlt danach die nächste Einheit. **Schutzregeln gehen immer vor.** Gleiche Daten führen immer zur gleichen Empfehlung. Die Begründung („Warum gerade das?“) nennt die Regel und die verwendeten Läufe. Was der Coach nur vorschlägt (z. B. Nachholen), entscheidet die Person selbst.
+Der Coach lernt aus den importierten Läufen den eigenen Wochenrhythmus und empfiehlt danach die nächste Einheit. **Schutzregeln gehen immer vor.** Gleiche Daten führen immer zur gleichen Empfehlung. Die Begründung („Warum gerade das?“) nennt die Regel und die verwendeten Läufe. Was der Coach nur vorschlägt (Nachholen, eine harte Einheit statt locker, ein nicht idealer Wunsch), entscheidet die Person selbst.
 
 ## Eingaben
 
@@ -12,7 +12,8 @@ Der Coach lernt aus den importierten Läufen den eigenen Wochenrhythmus und empf
 | Importierte Läufe | Datum, Laufzeit ohne Pausen, Puls, Runden, ohne Puls das Tempo |
 | Profil | Ziel, maximale Herzfrequenz (freiwillig) |
 | Knöpfe auf „Heute“ | „Passt“, „Weniger Zeit“, „Fühl mich nicht gut“ |
-| Entscheidung in der App | ausgefallene Einheit nachholen oder weglassen |
+| Entscheidung in der App | Vorschläge annehmen oder ablehnen |
+| Hinweis an den Coach (freiwillig, mit KI) | Wünsche und Angaben zum Tag als freier Text |
 
 Lauftage und Erfahrungsniveau werden nicht abgefragt, sondern aus den Läufen abgeleitet. Die Empfehlung gilt für heute. Wer heute schon gelaufen ist, bekommt die für morgen.
 
@@ -23,19 +24,20 @@ Geprüft wird von oben nach unten, **die erste passende gewinnt**. „Tage davor
 | # | Bedingung | Empfehlung |
 |---|---|---|
 | 1 | „Fühl mich nicht gut“ | Ruhetag |
-| 2 | weniger als 3 Läufe in den 14 Tagen davor | locker, als „allgemein“ gekennzeichnet: 30–45 min, ohne Lauf ab 30 min in den letzten 28 Tagen 20–30 min |
-| 3 | im Rhythmus ein freier Tag | Ruhetag |
-| 4 | ohne Rhythmus oder an wechselhaften Tagen: übliche Lauftage in den 6 Tagen davor erreicht | Ruhetag |
-| 5 | am Vortag hart oder lang gelaufen *(Ausnahme: hart am Vortag und lang heute sind beide üblich)* | locker und kurz |
-| 6 | Laufzeit der 7 Tage davor über 130 % der stärksten der 3 Wochen davor (ab 28 Tagen Daten) | locker und kurz |
-| 7 | harte oder lange Einheit in den 3 Tagen davor vorgezogen | locker |
-| 8 | Ziel Halbmarathon oder Marathon, kein langer Lauf im Rhythmus und in den 6 Tagen davor: an einem üblichen Lauftag, möglichst am Wochenende | lang |
-| 9 | im Rhythmus ein harter, langer oder lockerer Tag | hart, lang oder locker |
-| 10 | ohne Rhythmus: Ziel Halbmarathon oder Marathon, kein langer Lauf in den 6 Tagen davor | lang |
-| 11 | ohne Rhythmus oder an wechselhaften Tagen: in den 6 Tagen davor nichts Hartes und kein unklarer Lauf, längster Lauf mindestens 40 min, 3 von 4 Wochen mit mindestens 2 Lauftagen, kein harter Tag im Rhythmus und am Folgetag nichts Hartes oder Langes | hart |
-| 12 | sonst | locker |
+| 2 | Wiedereinstieg: mehr als 21 Tage ohne Lauf, bis 21 Tage nach dem ersten Lauf danach | locker mit 2/3, dann 5/6, dann der vollen üblichen Dauer von vor der Pause (je Woche). Ruhetag, wenn am Vortag gelaufen wurde oder die Lauftage von vor der Pause erreicht sind |
+| 3 | weniger als 3 Läufe in den 14 Tagen davor | locker, als „allgemein“ gekennzeichnet: 30–45 min, ohne Lauf ab 30 min in den letzten 28 Tagen 20–30 min |
+| 4 | im Rhythmus ein freier Tag | Ruhetag. Nach mindestens 4 Tagen ohne Lauf stattdessen locker |
+| 5 | ohne Rhythmus oder an wechselhaften Tagen: übliche Lauftage in den 6 Tagen davor erreicht | Ruhetag |
+| 6 | am Vortag hart oder lang gelaufen *(Ausnahme: hart am Vortag und lang heute sind beide üblich)* | locker und kurz |
+| 7 | Laufzeit der 7 Tage davor über 130 % der stärksten der 3 Wochen davor (ab 28 Tagen Daten) | locker und kurz |
+| 8 | harte oder lange Einheit in den 3 Tagen davor vorgezogen | locker |
+| 9 | Ziel Halbmarathon oder Marathon, kein langer Lauf im Rhythmus und in den 6 Tagen davor: an einem üblichen Lauftag, möglichst am Wochenende | lang |
+| 10 | im Rhythmus ein harter, langer oder lockerer Tag | hart, lang oder locker. Statt hart locker, wenn es schon 2 harte Einheiten in den 6 Tagen davor gab |
+| 11 | ohne Rhythmus: Ziel Halbmarathon oder Marathon, kein langer Lauf in den 6 Tagen davor | lang |
+| 12 | ohne Rhythmus oder an wechselhaften Tagen: in den 6 Tagen davor nichts Hartes und kein unklarer Lauf, längster Lauf mindestens 40 min, 3 von 4 Wochen mit mindestens 2 Lauftagen, kein harter Tag im Rhythmus und am Folgetag nichts Hartes oder Langes | hart |
+| 13 | sonst | locker |
 
-Danach gelten die Anpassung an den Tag und Vorschläge zum Nachholen (siehe unten).
+Danach gelten die Anpassung an den Tag, Vorschläge und Wünsche an den Coach (siehe unten).
 
 ## Anpassung an den Tag
 
@@ -57,6 +59,43 @@ Fehlt eine harte oder lange Einheit, schlägt der Coach bis zu 2 Tage danach vor
 
 Kein Vorschlag, wenn am nächsten Tag etwas Hartes oder Langes ansteht, am Vortag hart oder lang gelaufen wurde, der Umfang deutlich gestiegen ist, die Einheit vorgezogen wurde oder „Fühl mich nicht gut“ gilt.
 
+## Harte Einheiten als Angebot
+
+Wer nur locker läuft, bekommt harte Einheiten **angeboten**, nicht vorgeschrieben. Annehmen oder ablehnen geht mit einem Klick.
+
+- **Für wen:** mindestens 3 Lauftage pro Woche, 3 von 4 regelmäßige Wochen, längster Lauf mindestens 40 min, kein harter Tag im Rhythmus.
+- **Wann:** an einem üblichen lockeren Tag, nicht direkt neben einem harten oder langen Tag. Bei Ziel 10 km, Halbmarathon oder Marathon jede Woche, bei „fitter werden“ alle zwei Wochen.
+- **Wechsel:** Schwelle und VO2max im Wechsel, beginnend mit Schwelle.
+- **Stufen:** eine höher, wenn die vorige Einheit dieser Art gelaufen wurde. Eine zurück nach mehr als zwei Wochen ohne harte Einheit.
+
+| Stufe | Schwelle | VO2max |
+|---|---|---|
+| 1 | 3 × 5 min, 2 min Pause | 4 × 2 min, 2 min Pause |
+| 2 | 3 × 6 min, 2 min Pause | 4 × 3 min, 3 min Pause |
+| 3 | 3 × 8 min, 2 min Pause | 4 × 4 min, 3 min Pause |
+
+Eigene Intervalle auf der höchsten Stufe bleiben erhalten, solange die Einheit höchstens 75 min dauert.
+
+## Wünsche an den Coach
+
+Wer dem Coach schreibt, was heute los ist, bekommt eine Antwort der KI (siehe [[KI-im-Coach]]). Ob ein Wunsch geht, legen **die Regeln** fest, nicht die KI. Es gibt drei Stufen:
+
+| Stufe | Was passiert |
+|---|---|
+| **Passt** | Der Wunsch wird direkt zur Empfehlung. |
+| **Geht, aber nicht ideal** | Es bleibt beim Geplanten. Die KI nennt, was dagegen spricht. Der Wunsch steht als Vorschlag darunter und lässt sich übernehmen oder verwerfen. |
+| **Geht nicht** | Es bleibt beim Geplanten. Die KI nennt den Grund. An einem Ruhetag wird ein kurzer lockerer Lauf vorgeschlagen, wenn er passt. |
+
+| Wunsch | Passt | Geht, aber nicht ideal | Geht nicht |
+|---|---|---|---|
+| **Laufen am freien Tag** (kurz und locker) | auch direkt nach einem harten oder langen Tag | – | 6 Tage in Folge gelaufen; mehr Lauftage als in jeder der 3 Wochen davor; ohne festen Rhythmus schon die üblichen Lauftage erreicht |
+| **Harte Einheit** | sonst | zweite harte Einheit in 7 Tagen und damit mehr als ein Drittel der Läufe hart; statt des langen Laufs, wenn er dann in der Woche fehlt | in den 2 Tagen davor hart oder unklar; am Vortag lang; schon 2 harte in den 6 Tagen davor; am nächsten Tag der lange Lauf; in den nächsten 2 Tagen die nächste harte Einheit; längster Lauf unter 40 min; statt des langen Laufs bei Ziel Halbmarathon oder Marathon; als zusätzlicher Lauf, wenn auch ein kurzer nicht geht |
+| **Langen Lauf vorziehen** | der lange Tag kommt in den nächsten 2 Tagen | statt einer harten Einheit, die dann ausfällt | am Vortag hart oder unklar; letzter langer Lauf weniger als 5 Tage her; langer Tag erst später oder keiner im Rhythmus |
+
+- **Nichts Anstrengendes** gibt es beim Wiedereinstieg, bei zu wenig Daten, nach deutlich mehr Umfang (Regel 7), nach „Weniger Zeit“ und bei Beschwerden im Hinweis.
+- **Den langen Lauf vorzuziehen** geht auch nach 6 Lauftagen in Folge. Er kommt nicht dazu, sondern tauscht den Tag.
+- Entscheidungen gelten nur für ihren Tag. Ändert sich die Empfehlung, etwa durch einen neuen Lauf, verfällt der Vorschlag.
+
 ## Arten von Einheiten
 
 | Art | Dauer | Ablauf |
@@ -64,11 +103,12 @@ Kein Vorschlag, wenn am nächsten Tag etwas Hartes oder Langes ansteht, am Vorta
 | **Ruhetag** | – | kein Lauf |
 | **Locker** | 90–110 % der üblichen Dauer | gleichmäßig, man kann sich unterhalten |
 | **Locker und kurz** | 60–75 % der üblichen Dauer, mindestens 20–25 min | wie locker |
-| **Lang** | 95–105 % des mittleren der letzten 3 langen Läufe, mindestens ab der Grenze für „lang“, höchstens 150 min | gleichmäßig, man kann sich unterhalten |
-| **Hart** | Intervalle plus je 10 min Ein- und Auslaufen | wie die zuletzt erkannten Intervalle, sonst die Vorlage 5 × 3 min mit 2 min Trabpause *(ab US-17: 4 × 4 min)* |
+| **Lang** | vom letzten langen Lauf bis 5 min mehr, mindestens ab der Grenze für „lang“, höchstens 150 min | gleichmäßig, man kann sich unterhalten |
+| **Hart** | Intervalle plus je 10 min Ein- und Auslaufen | nach Stufe, siehe oben |
 
-- **Steigerung:** Nur der lange Lauf wächst, höchstens langsam und nicht jede Woche.
-- **Übliche Dauer:** Median der letzten 28 Tage ohne harte Läufe und ohne den längsten einer Woche, wenn er heraussticht. Für die Empfehlung begrenzt auf 20–75 min.
+- **Steigerung, langer Lauf:** 5 min mehr als der letzte, höchstens das 2,5-Fache der üblichen Dauer. Ein Ausreißer nach oben, etwa ein Wettkampf, zählt höchstens 5 min mehr als der mittlere der letzten 3.
+- **Steigerung, lockere Läufe:** nur bei Ziel Halbmarathon und Marathon. 5 min länger, wenn die übliche Dauer in den 21 Tagen davor nicht schon so viel gewachsen ist, höchstens bis 70 min übliche Dauer.
+- **Übliche Dauer:** Median der letzten 28 Tage ohne harte Läufe, ohne Läufe am Tag nach einem harten und ohne den längsten einer Woche, wenn er heraussticht. Für die Empfehlung begrenzt auf 20–75 min.
 - **Übliche Lauftage:** stärkste der letzten 4 Wochen (in der jüngsten zählen die 6 Tage davor), 2 bis 6.
 - **Der erste lange Lauf** dauert 100–110 % der Grenze für „lang“.
 - **Rundung** auf 5 min, beim langen Lauf die untere Grenze aufwärts. Tempovorgaben gibt es nicht.
@@ -94,30 +134,9 @@ Kein Vorschlag, wenn am nächsten Tag etwas Hartes oder Langes ansteht, am Vorta
 - **Freitag:** Ruhetag ohne Vorschlag, denn am Samstag kommt der lange Lauf.
 - **Samstag:** langer Lauf, 75–80 min. Mit „Fühl mich nicht gut“ wird daraus ein Ruhetag, und am Sonntag kommt der Vorschlag, ihn nachzuholen.
 
-## Geplant: harte Einheiten anbieten und aufbauen (US-17)
+## Rolle der KI
 
-Wer nur locker läuft, wird kaum noch schneller. Deshalb soll der Coach harte Einheiten **anbieten**, nicht vorschreiben:
-
-- **Für wen:** Ziel 10 km, Halbmarathon oder Marathon, mindestens 3 Lauftage pro Woche, 3 von 4 regelmäßige Wochen, kein harter Tag im Rhythmus. Bei „fitter werden“ höchstens alle zwei Wochen.
-- **Wann:** einmal pro Woche an einem üblichen lockeren Tag, nicht direkt vor oder nach einem harten oder langen Tag.
-- **Wie:** „Heute statt locker: Intervalle?“, annehmen oder ablehnen. Wer zweimal annimmt, hat einen harten Tag im Rhythmus.
-- **Wechsel:** Woche für Woche Schwelle und VO2max, beginnend mit Schwelle.
-- **Stufen:** eine höher, wenn die vorige Einheit dieser Art gelaufen wurde. Eine zurück nach mehr als zwei Wochen ohne harte Einheit.
-
-| Stufe | Schwelle | VO2max |
-|---|---|---|
-| 1 | 3 × 5 min, 2 min Pause | 4 × 2 min, 2 min Pause |
-| 2 | 3 × 6 min, 2 min Pause | 4 × 3 min, 3 min Pause |
-| 3 | 3 × 8 min, 2 min Pause | 4 × 4 min, 3 min Pause |
-
-- **Eigene Intervalle** bleiben erhalten. Ein erkannter Wechsel (z. B. 4 × 4 und 3 × 8) wird fortgesetzt.
-- **Vorlage** für harte Einheiten wird 4 × 4 min statt 5 × 3 min.
-
-## Rolle der KI (geplant)
-
-- **US-10:** Die KI erklärt die Empfehlung in 3–4 Sätzen und kann sie nicht ändern.
-- **US-15:** Die Regeln legen fest, was erlaubt ist, die KI wählt darin aus und berücksichtigt einen freien Text. Ohne KI oder bei ungültiger Antwort gilt die Regel.
-- **Sie bekommt nie** Dateien, Messpunkte, Orte oder Namen.
+Die KI erklärt die Empfehlung (US-10) und geht auf Hinweise ein (US-15, US-26, US-27). Sie wählt nur aus dem, was die Regeln erlauben, und der Code prüft das. Ohne KI oder bei ungültiger Antwort gilt die Empfehlung der Regeln. Einzelheiten stehen auf [[KI-im-Coach]].
 
 ## Wie die Regeln entstanden sind
 
@@ -141,14 +160,22 @@ Version 2 wurde an 6 erfundenen Läufer\*innen über 26 Wochen mit 0, 25 und 40 
 | Wer nie hart läuft, hätte fast nur „harte“ Läufe gehabt. | Der gemessene Höchstwert gilt nur mit deutlichem Abstand zum üblichen Puls. |
 | Nach einem einzelnen Lauf an einem freien Tag galt dieser Tag in der Woche darauf als Lauftag. | Bei den üblichen Lauftagen zählt der gleiche Wochentag der Vorwoche nicht. |
 
+**Wünsche an den Coach** wurden mit 11 erfundenen Lauftypen über 16 Wochen simuliert, die ständig hart, lang oder an jedem freien Tag laufen wollen:
+
+| Geprüft oder gefunden | Ergebnis |
+|---|---|
+| höchstens 2 harte Einheiten in 7 Tagen, nie an zwei Tagen hintereinander | in keinem Fall verletzt, weder bei Empfehlungen noch bei Vorschlägen |
+| Kurze Läufe auch nach harten und langen Tagen führten zu über 50 Lauftagen am Stück. | Auf Wunsch gibt es nie den siebten Lauftag in Folge. |
+
 ## Grenzen
 
 - Die Schwellenwerte sind an den Läufen einer Person mit sehr regelmäßigem Training entwickelt. Dass sie dort passen, ist kein unabhängiger Beleg.
-- Was man gewohnt ist, ist nicht automatisch gutes Training. Bis US-17 bekommt, wer nur locker läuft, keine harten Einheiten dazu.
+- Was man gewohnt ist, ist nicht automatisch gutes Training.
 - Der Coach braucht etwa zwei Wochen, um einen Rhythmus zu erkennen. Bis dahin ist er eher zu vorsichtig.
 - Wer den Wochentag wechselt, bekommt einige Wochen lang beide Tage empfohlen.
 - Intervalle werden nur erkannt, wenn die Uhr sie als Runden speichert. GPX-Dateien enthalten keine Runden.
-- Ein Wechsel zwischen verschiedenen Intervallen wird noch nicht erkannt, es gilt die zuletzt gelaufene Struktur (bis US-17).
+- Wer jeden nicht idealen Wunsch übernimmt, kann dauerhaft zwei harte Einheiten pro Woche laufen, auch bei nur 3 oder 4 Läufen. Der Coach weist jedes Mal darauf hin, hält aber nicht auf.
+- Die Grenzen für Wünsche (z. B. ein Drittel harte Läufe, 2 Tage Abstand) sind eigene Festlegungen und nicht durch Studien belegt.
 - Fehlt ein Lauf im Import, hält der Coach die Einheit für ausgefallen.
 - Wer 40 % der Einheiten auslässt, dessen Empfehlungen werden mit der Zeit kleiner.
 
@@ -160,3 +187,6 @@ Version 2 wurde an 6 erfundenen Läufer\*innen über 26 Wochen mit 0, 25 und 40 
 | 01.12.2026 | Untergrenze der üblichen Dauer 20 statt 25 min | Bei sehr kurzen Läufen war der lange Lauf kürzer als der lockere. |
 | 01.12.2026 | Version 2 (US-16) | Rückmeldung aus der ersten Nutzung und Rückblick auf eigene Läufe |
 | 02.12.2026 | Version 2.1: Anpassung an den Tag (US-08), US-17 geplant | Knöpfe statt Check-in; harte Einheiten sollen auch ohne Gewohnheit angeboten werden |
+| 07.12.2026 | Harte Einheiten als Angebot, Wechsel und Stufen (US-17) | Wer nur locker läuft, wird kaum schneller. |
+| 11.12.2026 | Wiedereinstieg, Steigerung, Obergrenze für harte Einheiten, Wünsche an den Coach | Simulation mit verschiedenen Lauftypen |
+| 12.12.2026 | Version 3: Wünsche in drei Stufen (US-26, US-27) | Ein Wunsch soll nicht nur gehen oder nicht gehen, sondern begründet abgewogen werden. |
