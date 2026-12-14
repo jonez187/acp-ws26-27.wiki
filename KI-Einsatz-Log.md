@@ -32,4 +32,6 @@
 
 15.12.2026 · Sprint 2 (aus Sprint 3 vorgezogen) · Claude Code · US-20 Garmin-Abruf (Schlüssel im Profil, verschlüsselt mit cryptography, Ablaufanzeige und Erneuern, Abruf auf der Import-Seite mit Ergebnis wie beim Datei-Import, Tests mit nachgebautem Garmin) · [übernommen] · Mensch entschied: Schlüssel im Profil statt .env, verschlüsselt speichern, cryptography freigegeben, Ablauf anzeigen, Trennen ohne Papierkorb  
 
-15.12.2026 · Sprint 2 · Claude Code · US-26 Alternative übernehmen (optionale Alternative in der Antwort der KI, Prüfung im Code nur locker/kurz und nie bei Beschwerden, Endpunkt zum Übernehmen, Anzeige unter dem Hinweis mit Fokus auf die neue Empfehlung, Tests mit nachgebauter KI) · [übernommen]   
+15.12.2026 · Sprint 2 · Claude Code · US-26 Alternative übernehmen (optionale Alternative in der Antwort der KI, Prüfung im Code nur locker/kurz und nie bei Beschwerden, Endpunkt zum Übernehmen, Anzeige unter dem Hinweis mit Fokus auf die neue Empfehlung, Tests mit nachgebauter KI) · [übernommen]    
+
+16.12.2026 · Sprint 2 · Claude Code · US-28: Vorschau der kommenden Tage mit Details und Ruhetag nach harten oder langen Tagen mit Claude Code umgesetzt (Berechnung aus denselben Regeln, Anzeige, Tests). [übernommen].  Mit Simulation über 16 Wochen und im Browser mit einer Kopie der eigenen Daten geprüft.
