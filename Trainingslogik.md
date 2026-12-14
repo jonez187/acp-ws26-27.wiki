@@ -53,8 +53,10 @@ Unter „Diese Woche“ zeigt die App für die restlichen Tage der Woche die vor
 - Berechnet wird sie mit denselben Regeln wie die Empfehlung. Die App geht die Tage nacheinander durch und nimmt an, dass jeder Tag wie empfohlen gelaufen wird.
 - Die Empfehlung für heute zählt so, wie sie gerade gilt, also mit „Weniger Zeit“, einem übernommenen Vorschlag oder einem Hinweis an den Coach. Die folgenden Tage ändern sich mit.
 - Läuft jemand wie angenommen, ist die Empfehlung am nächsten Tag dieselbe wie in der Vorschau. Geprüft mit einer Simulation über 16 Wochen und 44 Lauftypen, auch 6 Tage im Voraus.
-- Keine Vorschau ohne Rhythmus, bei zu wenig Daten und bei „Fühl mich nicht gut“.
-- Die KI wird dafür nicht gefragt.
+- Keine Vorschau bei zu wenig Daten,
+- Die KI wird dafür nicht gefragt.  
+- Antippen eines Tages zeigt die Einheit genauer, etwa welche Intervalle und ungefähr wie lange.
+
 
 ## Rhythmus
 
