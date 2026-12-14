@@ -1,4 +1,4 @@
-> **Status:** Version 3 vom 12.12.2026, umgesetzt mit US-09, US-16, US-08, US-17, US-15, US-26 und US-27.
+> **Status:** Version 3.1 vom 14.12.2026, umgesetzt mit US-09, US-16, US-08, US-17, US-15, US-26, US-27 und US-28.
 > **Heuristik, nicht wissenschaftlich validiert.** Die App ersetzt keine Trainerin, keinen Trainer und keine ärztliche Beratung.
 
 ## Grundprinzip
@@ -28,7 +28,7 @@ Geprüft wird von oben nach unten, **die erste passende gewinnt**. „Tage davor
 | 3 | weniger als 3 Läufe in den 14 Tagen davor | locker, als „allgemein“ gekennzeichnet: 30–45 min, ohne Lauf ab 30 min in den letzten 28 Tagen 20–30 min |
 | 4 | im Rhythmus ein freier Tag | Ruhetag. Nach mindestens 4 Tagen ohne Lauf stattdessen locker |
 | 5 | ohne Rhythmus oder an wechselhaften Tagen: übliche Lauftage in den 6 Tagen davor erreicht | Ruhetag |
-| 6 | am Vortag hart oder lang gelaufen *(Ausnahme: hart am Vortag und lang heute sind beide üblich)* | locker und kurz |
+| 6 | am Vortag hart oder lang gelaufen *(Ausnahme: hart am Vortag und lang heute sind beide üblich)* | Ruhetag. Ein kurzer lockerer Lauf geht auf Wunsch, die Begründung sagt das dazu |
 | 7 | Laufzeit der 7 Tage davor über 130 % der stärksten der 3 Wochen davor (ab 28 Tagen Daten) | locker und kurz |
 | 8 | harte oder lange Einheit in den 3 Tagen davor vorgezogen | locker |
 | 9 | Ziel Halbmarathon oder Marathon, kein langer Lauf im Rhythmus und in den 6 Tagen davor: an einem üblichen Lauftag, möglichst am Wochenende | lang |
@@ -44,7 +44,17 @@ Danach gelten die Anpassung an den Tag, Vorschläge und Wünsche an den Coach (s
 - **„Fühl mich nicht gut“:** Ruhetag (Regel 1), auch bei zu wenig Daten. Solange das gilt, wird nichts zum Nachholen vorgeschlagen. Beschwerden werden nicht gedeutet.
 - **„Weniger Zeit“:** lockerer Lauf von 20–30 min, nie länger als geplant. Das gilt auch für eine nachgeholte Einheit. An Ruhetagen fehlt der Knopf.
 - **„Passt“:** ändert nichts und wird für das Feedback gespeichert.
-- Alle drei gelten nur für ihren Tag und lassen sich zurücknehmen. „Warum?“ nennt die Anpassung und was geplant war.
+- Alle drei gelten nur für ihren Tag und lassen sich zurücknehmen. „Warum?“ nennt die Anpassung und was geplant war.  
+
+## Vorschau auf die Woche
+
+Unter „Diese Woche“ zeigt die App für die restlichen Tage der Woche die voraussichtliche Einheit: locker, lang, hart oder Pause, ohne Minuten.
+
+- Berechnet wird sie mit denselben Regeln wie die Empfehlung. Die App geht die Tage nacheinander durch und nimmt an, dass jeder Tag wie empfohlen gelaufen wird.
+- Die Empfehlung für heute zählt so, wie sie gerade gilt, also mit „Weniger Zeit“, einem übernommenen Vorschlag oder einem Hinweis an den Coach. Die folgenden Tage ändern sich mit.
+- Läuft jemand wie angenommen, ist die Empfehlung am nächsten Tag dieselbe wie in der Vorschau. Geprüft mit einer Simulation über 16 Wochen und 44 Lauftypen, auch 6 Tage im Voraus.
+- Keine Vorschau ohne Rhythmus, bei zu wenig Daten und bei „Fühl mich nicht gut“.
+- Die KI wird dafür nicht gefragt.
 
 ## Rhythmus
 
@@ -189,4 +199,6 @@ Version 2 wurde an 6 erfundenen Läufer\*innen über 26 Wochen mit 0, 25 und 40 
 | 02.12.2026 | Version 2.1: Anpassung an den Tag (US-08), US-17 geplant | Knöpfe statt Check-in; harte Einheiten sollen auch ohne Gewohnheit angeboten werden |
 | 07.12.2026 | Harte Einheiten als Angebot, Wechsel und Stufen (US-17) | Wer nur locker läuft, wird kaum schneller. |
 | 11.12.2026 | Wiedereinstieg, Steigerung, Obergrenze für harte Einheiten, Wünsche an den Coach | Simulation mit verschiedenen Lauftypen |
-| 12.12.2026 | Version 3: Wünsche in drei Stufen (US-26, US-27) | Ein Wunsch soll nicht nur gehen oder nicht gehen, sondern begründet abgewogen werden. |
+| 12.12.2026 | Version 3: Wünsche in drei Stufen (US-26, US-27) | Ein Wunsch soll nicht nur gehen oder nicht gehen, sondern begründet abgewogen werden. |  
+| 14.12.2026 | Version 3.1: Ruhetag nach harten und langen Tagen, Vorschau auf die Woche (US-28) | Nach einer anstrengenden Einheit soll erst einmal Pause sein, ein kurzer Lauf bleibt auf Wunsch möglich. Wer immer genau wie empfohlen läuft, läuft dadurch einen Tag pro Woche weniger. |
+
