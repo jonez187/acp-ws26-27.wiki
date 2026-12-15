@@ -63,7 +63,8 @@ Unter „Diese Woche“ zeigt die App für die restlichen Tage der Woche die vor
 - **Gewohnheit entsteht,** wenn an 2 der letzten 3 gleichen Wochentage dieselbe Art gelaufen wurde.
 - **Sie bleibt,** solange es 3 der letzten 8 sind. Sonst würde der Rhythmus mit jedem Ausfall schrumpfen.
 - **Wechselhaft** ist ein Tag, an dem mal so und mal so gelaufen wurde, oder an dem zuletzt erstmals gelaufen wurde.
-- **Ein Rhythmus ist erkannt** bei mindestens 2 festen Tagen, auf die mindestens zwei Drittel der Läufe der letzten 3 Wochen fallen.
+- **Ein Rhythmus ist erkannt** bei mindestens 2 festen Tagen, auf die mindestens zwei Drittel der Läufe der letzten 3 Wochen fallen.  
+- **„Warum gerade das?“** nennt die letzten 4 Läufe, die eine Gewohnheit zeigen, nicht alle aus 8 Wochen.  
 
 ## Ausgefallene Einheiten
 
@@ -101,12 +102,13 @@ Wer dem Coach schreibt, was heute los ist, bekommt eine Antwort der KI (siehe [[
 | Wunsch | Passt | Geht, aber nicht ideal | Geht nicht |
 |---|---|---|---|
 | **Laufen am freien Tag** (kurz und locker) | auch direkt nach einem harten oder langen Tag | – | 6 Tage in Folge gelaufen; mehr Lauftage als in jeder der 3 Wochen davor; ohne festen Rhythmus schon die üblichen Lauftage erreicht |
-| **Harte Einheit** | sonst | zweite harte Einheit in 7 Tagen und damit mehr als ein Drittel der Läufe hart; statt des langen Laufs, wenn er dann in der Woche fehlt | in den 2 Tagen davor hart oder unklar; am Vortag lang; schon 2 harte in den 6 Tagen davor; am nächsten Tag der lange Lauf; in den nächsten 2 Tagen die nächste harte Einheit; längster Lauf unter 40 min; statt des langen Laufs bei Ziel Halbmarathon oder Marathon; als zusätzlicher Lauf, wenn auch ein kurzer nicht geht |
+| **Harte Einheit** | sonst; steht die nächste harte Einheit im Rhythmus in den nächsten 2 Tagen an, wird sie vorgezogen | zweite harte Einheit in 7 Tagen und damit mehr als ein Drittel der Läufe hart (nicht beim Vorziehen); statt des langen Laufs, wenn er dann in der Woche fehlt | in den 2 Tagen davor hart oder unklar; am Vortag lang; schon 2 harte in den 6 Tagen davor; am nächsten Tag der lange Lauf; längster Lauf unter 40 min; statt des langen Laufs bei Ziel Halbmarathon oder Marathon; als zusätzlicher Lauf, wenn auch ein kurzer nicht geht |
 | **Langen Lauf vorziehen** | der lange Tag kommt in den nächsten 2 Tagen | statt einer harten Einheit, die dann ausfällt | am Vortag hart oder unklar; letzter langer Lauf weniger als 5 Tage her; langer Tag erst später oder keiner im Rhythmus |
 
 - **Nichts Anstrengendes** gibt es beim Wiedereinstieg, bei zu wenig Daten, nach deutlich mehr Umfang (Regel 7), nach „Weniger Zeit“ und bei Beschwerden im Hinweis.
 - **Den langen Lauf vorzuziehen** geht auch nach 6 Lauftagen in Folge. Er kommt nicht dazu, sondern tauscht den Tag.
-- Entscheidungen gelten nur für ihren Tag. Ändert sich die Empfehlung, etwa durch einen neuen Lauf, verfällt der Vorschlag.
+- Entscheidungen gelten nur für ihren Tag. Ändert sich die Empfehlung, etwa durch einen neuen Lauf, verfällt der Vorschlag.  
+- **Eine harte Einheit vorzuziehen** kommt nicht dazu, sondern ersetzt die nächste aus dem Rhythmus. An deren Tag ist danach Ruhetag (einen Tag später) oder ein lockerer Lauf (zwei Tage später), wie beim langen Lauf. „Mit morgen tauschen“ zählt als Wunsch nach der Einheit von morgen. Den Lauf von heute auf einen späteren Tag verschieben kann der Coach nicht, er entscheidet nur über den Tag selbst. Dann bleibt es beim Geplanten. Fällt eine harte oder lange Einheit aus, schlägt der Coach ohnehin vor, sie nachzuholen (siehe „Ausgefallene Einheiten“).
 
 ## Arten von Einheiten
 
@@ -148,7 +150,7 @@ Wer dem Coach schreibt, was heute los ist, bekommt eine Antwort der KI (siehe [[
 
 ## Rolle der KI
 
-Die KI erklärt die Empfehlung (US-10) und geht auf Hinweise ein (US-15, US-26, US-27). Sie wählt nur aus dem, was die Regeln erlauben, und der Code prüft das. Ohne KI oder bei ungültiger Antwort gilt die Empfehlung der Regeln. Einzelheiten stehen auf [[KI-im-Coach]].
+Die KI erklärt die Empfehlung (US-10) und geht auf Hinweise ein (US-15, US-26, US-27). Sie wählt nur aus dem, was die Regeln erlauben, und der Code prüft das. Ohne KI oder bei ungültiger Antwort gilt die Empfehlung der Regeln. Einzelheiten stehen auf [[KI-im-Coach]]. 
 
 ## Wie die Regeln entstanden sind
 
@@ -202,5 +204,6 @@ Version 2 wurde an 6 erfundenen Läufer\*innen über 26 Wochen mit 0, 25 und 40 
 | 07.12.2026 | Harte Einheiten als Angebot, Wechsel und Stufen (US-17) | Wer nur locker läuft, wird kaum schneller. |
 | 11.12.2026 | Wiedereinstieg, Steigerung, Obergrenze für harte Einheiten, Wünsche an den Coach | Simulation mit verschiedenen Lauftypen |
 | 12.12.2026 | Version 3: Wünsche in drei Stufen (US-26, US-27) | Ein Wunsch soll nicht nur gehen oder nicht gehen, sondern begründet abgewogen werden. |  
-| 14.12.2026 | Version 3.1: Ruhetag nach harten und langen Tagen, Vorschau auf die Woche (US-28) | Nach einer anstrengenden Einheit soll erst einmal Pause sein, ein kurzer Lauf bleibt auf Wunsch möglich. Wer immer genau wie empfohlen läuft, läuft dadurch einen Tag pro Woche weniger. |
+| 14.12.2026 | Version 3.1: Ruhetag nach harten und langen Tagen, Vorschau auf die Woche (US-28) | Nach einer anstrengenden Einheit soll erst einmal Pause sein, ein kurzer Lauf bleibt auf Wunsch möglich. Wer immer genau wie empfohlen läuft, läuft dadurch einen Tag pro Woche weniger. |  
+| 15.12.2026 | Version 3.2: harte Einheit vorziehen | Wer an einem harten Tag keine Zeit hat, soll die Einheit vorher laufen können, statt einen Grund dagegen zu bekommen. |
 
