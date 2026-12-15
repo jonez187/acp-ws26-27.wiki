@@ -34,4 +34,6 @@
 
 15.12.2026 · Sprint 2 · Claude Code · US-26 Alternative übernehmen (optionale Alternative in der Antwort der KI, Prüfung im Code nur locker/kurz und nie bei Beschwerden, Endpunkt zum Übernehmen, Anzeige unter dem Hinweis mit Fokus auf die neue Empfehlung, Tests mit nachgebauter KI) · [übernommen]    
 
-16.12.2026 · Sprint 2 · Claude Code · US-28: Vorschau der kommenden Tage mit Details und Ruhetag nach harten oder langen Tagen mit Claude Code umgesetzt (Berechnung aus denselben Regeln, Anzeige, Tests). [übernommen].  Mit Simulation über 16 Wochen und im Browser mit einer Kopie der eigenen Daten geprüft.
+16.12.2026 · Sprint 2 · Claude Code · US-28: Vorschau der kommenden Tage mit Details und Ruhetag nach harten oder langen Tagen mit Claude Code umgesetzt (Berechnung aus denselben Regeln, Anzeige, Tests). [übernommen].  Mit Simulation über 16 Wochen und im Browser mit einer Kopie der eigenen Daten geprüft.  
+
+16.12.2026 · Sprint 2 · Claude Code · US-29: Wahl der Art der Intervalle mit Claude Code umgesetzt (Regeln, Anweisung an die KI, Tests). Mit Simulation über 16 Wochen und echten KI-Antworten mit erfundenen Daten geprüft [übernommen] · als folge dessen Pulszonen Issue angepasst 
