@@ -1,4 +1,4 @@
-> **Status:** Version 3.1 vom 14.12.2026, umgesetzt mit US-09, US-16, US-08, US-17, US-15, US-26, US-27 und US-28.
+> **Status:** Version 3.4 vom 16.12.2026, umgesetzt mit US-09, US-16, US-08, US-17, US-15, US-26, US-27, US-28, US-29 und US-32.
 > **Heuristik, nicht wissenschaftlich validiert.** Die App ersetzt keine Trainerin, keinen Trainer und keine ärztliche Beratung.
 
 ## Grundprinzip
@@ -127,7 +127,9 @@ Wer dem Coach schreibt, was heute los ist, bekommt eine Antwort der KI (siehe [[
 - **Der erste lange Lauf** dauert 100–110 % der Grenze für „lang“.
 - **Rundung** auf 5 min, beim langen Lauf die untere Grenze aufwärts. Tempovorgaben gibt es nicht.
 
-## Einordnung der Läufe
+## Einordnung der Läufe  
+
+**Einheiten:** Läufe am selben Tag mit höchstens 30 Minuten Pause dazwischen zählen für den Coach als eine Einheit, etwa getrennt aufgezeichnetes Ein- und Auslaufen. Jede Aufzeichnung wird zuerst für sich eingeordnet. Die Einheit ist hart, wenn eine davon hart ist, und dauert so lange wie alle zusammen, ohne die Pausen. Ob sie lang ist, richtet sich nach dieser Dauer. Läufe mit mehr Pause dazwischen, etwa morgens und abends, bleiben getrennt. Auch „Aktivitäten“ und „Fortschritt“ zählen und zeigen eine Einheit als einen Lauf. Die einzelnen Aufzeichnungen lassen sich dort aufklappen, und jede behält ihre Detailseite mit Links zu den anderen Teilen der Einheit.  
 
 **Hart**, wenn eines davon zutrifft:
 1. **Intervalle in den Runden:** mindestens 2 ähnlich lange schnelle Abschnitte mit ähnlich langen, im Mittel mindestens 20 % langsameren Pausen.
@@ -205,5 +207,7 @@ Version 2 wurde an 6 erfundenen Läufer\*innen über 26 Wochen mit 0, 25 und 40 
 | 11.12.2026 | Wiedereinstieg, Steigerung, Obergrenze für harte Einheiten, Wünsche an den Coach | Simulation mit verschiedenen Lauftypen |
 | 12.12.2026 | Version 3: Wünsche in drei Stufen (US-26, US-27) | Ein Wunsch soll nicht nur gehen oder nicht gehen, sondern begründet abgewogen werden. |  
 | 14.12.2026 | Version 3.1: Ruhetag nach harten und langen Tagen, Vorschau auf die Woche (US-28) | Nach einer anstrengenden Einheit soll erst einmal Pause sein, ein kurzer Lauf bleibt auf Wunsch möglich. Wer immer genau wie empfohlen läuft, läuft dadurch einen Tag pro Woche weniger. |  
-| 15.12.2026 | Version 3.2: harte Einheit vorziehen | Wer an einem harten Tag keine Zeit hat, soll die Einheit vorher laufen können, statt einen Grund dagegen zu bekommen. |
+| 15.12.2026 | Version 3.2: harte Einheit vorziehen | Wer an einem harten Tag keine Zeit hat, soll die Einheit vorher laufen können, statt einen Grund dagegen zu bekommen. |  
+| 16.12.2026 | Version 3.4: Läufe kurz nacheinander als eine Einheit (US-32) | Getrennt aufgezeichnetes Ein- und Auslaufen zählte als eigene lockere Läufe. Bei jeder harten Einheit so aufgezeichnet, sank die übliche Dauer in der Simulation im Mittel um 15 Minuten. |
+
 
