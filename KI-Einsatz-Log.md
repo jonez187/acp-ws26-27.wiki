@@ -36,4 +36,6 @@
 
 16.12.2026 · Sprint 2 · Claude Code · US-28: Vorschau der kommenden Tage mit Details und Ruhetag nach harten oder langen Tagen mit Claude Code umgesetzt (Berechnung aus denselben Regeln, Anzeige, Tests). [übernommen].  Mit Simulation über 16 Wochen und im Browser mit einer Kopie der eigenen Daten geprüft.  
 
-16.12.2026 · Sprint 2 · Claude Code · US-29: Wahl der Art der Intervalle mit Claude Code umgesetzt (Regeln, Anweisung an die KI, Tests). Mit Simulation über 16 Wochen und echten KI-Antworten mit erfundenen Daten geprüft [übernommen] · als folge dessen Pulszonen Issue angepasst 
+16.12.2026 · Sprint 2 · Claude Code · US-29: Wahl der Art der Intervalle mit Claude Code umgesetzt (Regeln, Anweisung an die KI, Tests). Mit Simulation über 16 Wochen und echten KI-Antworten mit erfundenen Daten geprüft [übernommen] · als folge dessen Pulszonen Issue angepasst   
+
+17.12.2026 · Sprint 2 · Claude Code · US-32: Läufe kurz nacheinander als eine Einheit mit Claude Code umgesetzt (Einordnung, Anzeige in Heute, Aktivitäten und Fortschritt, Tests). Mit Simulation über 16 Wochen, den eigenen Läufen und im Browser geprüft.
