@@ -1,0 +1,3 @@
+- Wie entscheiden wir welche Anbieter direkt angebunden werden?
+- IAM System nötig für Launch -> Reicht das zeitlich? Ist das wirklich agil den gesamten Fokus ab jetzt darauf zu legen?
+- VM nötig für Launch -> wo?
