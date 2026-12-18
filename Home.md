@@ -46,7 +46,7 @@ Das Ziel ist es, Läufer*innen dabei zu unterstützen, ihren Trainingsfortschrit
 ### 05 · Project Documentation  
 
 - [[KI-Einsatz-Log]]  
-- [[Entscheidungen und offene Fragen]]  
+- [[Offene Fragen]]  
 - [[Lessons Learned]]  
   
 ## Projektstatus  
