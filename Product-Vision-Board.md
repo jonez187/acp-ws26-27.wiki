@@ -4,7 +4,7 @@
 
 ### Train smarter, not just harder.
 
-Individuelles und verständliches Lauftraining durch die intelligente Analyse tatsächlich absolvierter Trainingsaktivitäten. Wir unterstützen Freizeit- und ambitionierte Hobbyläufer*innen dabei, ihre Trainingsziele flexibel und zeitsparend zu verfolgen und zukünftige Trainingseinheiten an ihren Leistungsstand und Alltag anzupassen. Dabei bieten wir eine kostengünstige Alternative zu kostenpflichtigen Lauf- und Trainingsapps.  
+Individuelles und verständliches Lauftraining durch die intelligente Analyse tatsächlich absolvierter Trainingsaktivitäten. Wir unterstützen Freizeit- und ambitionierte Hobbyläufer*innen dabei, ihre Trainingsziele flexibel und zeitsparend zu verfolgen und zukünftige Trainingseinheiten an ihren Leistungsstand und Alltag anzupassen. Dabei bieten wir eine kostengünstige Alternative zu kostenpflichtigen Lauf- und Trainingsapps und personal Coaches.  
 
 ## Target Group
 
