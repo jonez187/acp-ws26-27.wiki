@@ -2,7 +2,7 @@
 
 Der AI Running Coach richtet sich primär an Freizeitläuferinnen und ambitionierte Hobbyläuferinnen, die regelmäßig trainieren und ihre sportliche Leistung verbessern möchten.
 
-Die Zielgruppe umfasst insbesondere Personen, die ihre Laufaktivitäten bereits mit einer Sportuhr oder einer Fitness-App aufzeichnen und dadurch über eigene Trainingsdaten verfügen.
+Die Zielgruppe umfasst insbesondere junge Personen mit geringem Budget, die ihre Laufaktivitäten bereits mit einer Sportuhr oder einer Fitness-App aufzeichnen und dadurch über eigene Trainingsdaten verfügen.
 
 ## 2. Problemstellung
 
