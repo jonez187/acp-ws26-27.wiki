@@ -8,9 +8,10 @@ Die Zielgruppe umfasst insbesondere junge Personen mit geringem Budget, die ihre
 
 Viele Hobbyläufer*innen zeichnen ihre Trainingseinheiten regelmäßig mit Sportuhren und Fitness-Apps auf. Dadurch entstehen zahlreiche Trainingsdaten, beispielsweise zu Distanz, Dauer, Geschwindigkeit und Herzfrequenz.
 
-Die vorhandenen Daten werden häufig hauptsächlich zur nachträglichen Betrachtung einzelner Aktivitäten oder zur Visualisierung des Trainingsfortschritts verwendet. Die Interpretation dieser Daten und die Ableitung sinnvoller Konsequenzen für das zukünftige Training erfordern jedoch eigenes Wissen und zusätzlichen Aufwand.
+Die vorhandenen Daten werden häufig hauptsächlich zur nachträglichen Betrachtung einzelner Aktivitäten oder zur Visualisierung des Trainingsfortschritts verwendet. Die Interpretation dieser Daten und die Ableitung sinnvoller Konsequenzen für das zukünftige Training bleibt bei den Nutzern und erfordert eigenes Wissen und zusätzlichen Aufwand.
 
 Insbesondere ohne persönliche Trainingsbetreuung kann es schwierig sein, die eigene Trainingsbelastung richtig einzuschätzen und die nächsten Trainingseinheiten entsprechend anzupassen.  
+Ein eigener Coach ist jedoch den meisten Hobbysportlern zu teuer.
 
 ### Zentrale Probleme
 
