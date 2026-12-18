@@ -51,4 +51,4 @@ Das Ziel ist es, Läufer*innen dabei zu unterstützen, ihren Trainingsfortschrit
   
 ## Projektstatus  
 
-Das Projekt befindet sich in der initialen Planungs- und Konzeptionsphase. Die Inhalte dieses Wikis werden während der Entwicklung fortlaufend ergänzt und aktualisiert.
+Das Projekt befindet sich in der iterativen Entwicklungsphase. Die Inhalte dieses Wikis werden während der Entwicklung fortlaufend ergänzt und aktualisiert.
