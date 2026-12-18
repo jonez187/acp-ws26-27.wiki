@@ -21,16 +21,17 @@ _Welches Problem löst es? / Welchen Nutzen bringt es?_
 - Übersicht: Trainingsfortschritte, Trainingsumfang und Intensität einfach nachvollziehen können.
 - Individualisierung: Trainingsempfehlungen erhalten, die auf den eigenen Leistungsstand und die bisherigen Aktivitäten abgestimmt sind.
 - Anpassungsfähigkeit: Trainingsplanung an tatsächlich absolvierte oder ausgefallene Einheiten anpassen können.
+- Flexibilität: Trainingsempfehlungen an verfügbare Zeit und auch an subjektive persönliche Rückmeldungen anpassen können.
 - Belastungssteuerung: Trainingsbelastung besser einschätzen und eine ausgewogene Verteilung von intensiven und lockeren Einheiten unterstützen.
 - Verständlichkeit: Nachvollziehen können, warum bestimmte Trainingsempfehlungen gegeben werden.
 - Zeitersparnis: Weniger Aufwand für die eigenständige Auswertung und Interpretation von Trainingsdaten.
 - Motivation: Trainingsfortschritte erkennen und durch nachvollziehbare Rückmeldungen motiviert bleiben.
-- Flexibilität: Trainingsempfehlungen an verfügbare Zeit und persönliche Rückmeldungen anpassen können.
 
 ## Product
 
 _Was macht es besonders?_  
-- Eine zentrale, herstellerunabhängige Plattform zur Auswertung persönlicher Laufaktivitäten.
+- Eine zentrale Plattform zur Auswertung persönlicher Laufaktivitäten.
+- Möglichkeit Daten von verschiedenen Anbietern hochzuladen.
 - Automatische Auswertung von Trainingskennzahlen wie Distanz, Dauer, Geschwindigkeit und Trainingsumfang.
 - Übersichtliches Trainings-Dashboard zur Darstellung von Fortschritten und Entwicklungen.
 - KI-gestützte Analyse und Bewertung der absolvierten Trainingseinheiten.
