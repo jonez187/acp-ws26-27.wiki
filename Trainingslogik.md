@@ -140,7 +140,24 @@ Wer dem Coach schreibt, was heute los ist, bekommt eine Antwort der KI (siehe [[
 
 **Lang:** ab dem 1,2-Fachen des oberen Viertels dieser Läufe, mindestens aber 15 Minuten mehr (bei kurzen Läufen unter 40 Minuten entsprechend weniger, z. B. 7,5 Minuten bei 20). Höchstens 140 Minuten, ein Lauf ab 140 Minuten ist immer lang. Das obere Viertel statt des Medians, damit kurze Erholungsläufe die Grenze nicht drücken.
 
-**Unklar:** Die Daten reichen nicht aus. Im Rhythmus zählt der Lauf als locker.
+**Unklar:** Die Daten reichen nicht aus. Im Rhythmus zählt der Lauf als locker.  
+
+### Pulszonen (US-22)
+
+Die App teilt den Puls in fünf Zonen: Sehr locker, Locker, Zügig, Schwelle, Maximal. Festgelegt sind sie durch die Obergrenzen der Zonen 1 bis 4, Zone 5 reicht bis zum maximalen Puls.
+
+**Woher die Zonen kommen**, in dieser Reihenfolge:
+1. Selbst im Profil unter „Puls & Zonen“ eingetragen.
+2. Von Garmin übernommen. Das passiert nur auf Knopfdruck im Profil, nie beim Abruf der Läufe. Die App liest die Zonen und den maximalen Puls aus der FIT-Datei des neuesten Laufs, denn dort stehen die Zonen, die auf der Uhr eingestellt sind.
+3. Geschätzt aus dem maximalen Puls: Zone 1 bis 60 %, Zone 2 bis 75 %, Zone 3 bis 82 %, Zone 4 bis 90 %. Ohne Angabe im Profil gilt der höchste gehaltene Puls aus den Läufen. Geschätzte Zonen sind überall als „geschätzt“ markiert.
+
+Das Alter und die Formel „220 minus Alter“ nutzt die App nicht. Die Formel liegt bei einzelnen Personen oft mehr als 10 Schläge daneben.
+
+**Wo sie zu sehen sind**
+- Detailseite: Zeit pro Zone. Die Pulskurve lässt sich nach Zonen färben.
+- Ein lockerer Lauf mit mindestens 20 % der Zeit in Zone 4 oder 5 bekommt einen Hinweis.
+- Fortschritt: Verteilung der Zeit auf die Zonen pro Woche.
+- Die Zeit pro Zone wird aus den gespeicherten Pulswerten berechnet, auch für alte Läufe. Sie gilt immer mit den aktuellen Zonen.
 
 ## Beispiel (erfundene Daten)
 
@@ -208,6 +225,7 @@ Version 2 wurde an 6 erfundenen Läufer\*innen über 26 Wochen mit 0, 25 und 40 
 | 12.12.2026 | Version 3: Wünsche in drei Stufen (US-26, US-27) | Ein Wunsch soll nicht nur gehen oder nicht gehen, sondern begründet abgewogen werden. |  
 | 14.12.2026 | Version 3.1: Ruhetag nach harten und langen Tagen, Vorschau auf die Woche (US-28) | Nach einer anstrengenden Einheit soll erst einmal Pause sein, ein kurzer Lauf bleibt auf Wunsch möglich. Wer immer genau wie empfohlen läuft, läuft dadurch einen Tag pro Woche weniger. |  
 | 15.12.2026 | Version 3.2: harte Einheit vorziehen | Wer an einem harten Tag keine Zeit hat, soll die Einheit vorher laufen können, statt einen Grund dagegen zu bekommen. |  
-| 16.12.2026 | Version 3.4: Läufe kurz nacheinander als eine Einheit (US-32) | Getrennt aufgezeichnetes Ein- und Auslaufen zählte als eigene lockere Läufe. Bei jeder harten Einheit so aufgezeichnet, sank die übliche Dauer in der Simulation im Mittel um 15 Minuten. |
+| 16.12.2026 | Version 3.4: Läufe kurz nacheinander als eine Einheit (US-32) | Getrennt aufgezeichnetes Ein- und Auslaufen zählte als eigene lockere Läufe. Bei jeder harten Einheit so aufgezeichnet, sank die übliche Dauer in der Simulation im Mittel um 15 Minuten. |  
+| 19.12.2026 | US-22: Pulszonen aus Profil, Garmin oder geschätzt. Anzeige auf der Detailseite und in Fortschritt. Die Trainingslogik ist unverändert. |
 
 
