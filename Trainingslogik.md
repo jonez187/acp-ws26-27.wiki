@@ -135,17 +135,26 @@ Wer dem Coach schreibt, was heute los ist, bekommt eine Antwort der KI (siehe [[
 **Hart**, wenn eines davon zutrifft:
 1. **Intervalle in den Runden:** mindestens 2 ähnlich lange schnelle Abschnitte mit ähnlich langen, im Mittel mindestens 20 % langsameren Pausen.
 2. **Puls:** mindestens 15 % der Zeit über der Mitte von Zone 4. Bei geschätzten Zonen sind das 86 % der maximalen Herzfrequenz. Der Puls muss für mindestens die Hälfte der Zeit vorliegen.
-3. **Tempo, nur wenn der Puls nichts aussagt:** Die Pace der schnellsten 2 Minuten ist mindestens 18 % schneller als die Median-Pace der 28 Tage bis zu diesem Lauf (mindestens 3 Läufe).  
+3. **Tempo, nur wenn der Puls nichts aussagt:** Die Pace der schnellsten 2 Minuten ist mindestens 18 % schneller als die Median-Pace der 28 Tage bis zu diesem Lauf (mindestens 3 Läufe).
+
+**Warum die Mitte von Zone 4?** Auch lockere Läufe kommen oft an den Anfang von Zone 4, etwa am Berg oder bei Hitze. In einer Simulation mit erfundenen Personen galten 20 % der lockeren Läufe als hart, wenn die ganze Zone 4 zählte, ab der Mitte nur 2 %.
 
 **Wenn die Zonen nur geschätzt sind:** Ohne eingetragene maximale Herzfrequenz, eigene Zonen oder Zonen von Garmin kann die Schätzung weit danebenliegen. Dann zählt auch der eigene übliche Puls:
 - Üblich ist der mittlere Puls der ruhigeren Hälfte der Läufe aus den letzten 56 Tagen (mindestens 4 Läufe ab 15 Minuten).
 - Anstrengend ist es ab 12 % über diesem Wert.
-- Die Grenze für hart ist das Mittel aus diesem Wert und der Mitte der geschätzten Zone 4. Lassen sich keine Zonen schätzen, gilt nur der eigene Wert.  
+- Die Grenze für hart ist das Mittel aus diesem Wert und der Mitte der geschätzten Zone 4. Lassen sich keine Zonen schätzen, gilt nur der eigene Wert.
 
 **Schwelle oder VO2max:** Hat ein Lauf Intervalle, entscheidet der Puls in der zweiten Hälfte der letzten zwei schnellen Abschnitte: Zone 4 ist Schwelle, Zone 5 ist VO2max. Am Anfang eines Abschnitts hinkt der Puls hinterher und sagt noch wenig aus. Die Länge entscheidet (ab 5 Minuten Schwelle, darunter VO2max), wenn
 - die Abschnitte kürzer als 3 Minuten sind,
 - der Puls fehlt oder nicht über Zone 3 kommt,
 - die Zonen nur geschätzt sind.  
+
+**Hart gelaufen oder hart trainiert?** Wer schon beim lockeren Laufen einen hohen Puls hat, etwa am Anfang, strengt sich an, trainiert aber nicht gezielt hart. Der Coach unterscheidet deshalb:
+- Für die **Erholung** zählt jeder harte Lauf. Am Tag danach ist erst einmal Pause.
+- Als **Gewohnheit** für harte Einheiten zählt ein harter Lauf nur, wenn er sich von den eigenen Läufen abhebt: Er hat erkannte Intervalle, oder der Puls liegt mindestens 15 % der Zeit wenigstens 10 % über dem üblichen. So zählen auch harte Dauerläufe. Ohne Puls entscheidet das Tempo wie bisher.
+- Waren mehr als die Hälfte der Läufe in vier Wochen hart, ohne sich abzuheben, steht bei „Warum gerade das?“: „Dein Puls ist bei den meisten Läufen hoch. Lauf langsamer oder mach Gehpausen.“
+
+Diese Läufe zählen auch für die übliche Dauer und die Grenze für lange Läufe. Bisher konnte der erste lange Lauf 140 Minuten lang werden, wenn alle Läufe davor hart waren.
 
 **Maximale Herzfrequenz**, in dieser Reihenfolge:
 1. Der Wert aus dem Profil, selbst eingetragen oder von Garmin übernommen.
