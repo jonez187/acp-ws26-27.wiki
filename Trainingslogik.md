@@ -1,4 +1,4 @@
-> **Status:** Version 3.5 vom 23.12.2026, umgesetzt mit US-09, US-16, US-08, US-17, US-15, US-26, US-27, US-28, US-29, US-30, US-32 und US-35.
+> **Status:** Version 3.6 vom 23.12.2026, umgesetzt mit US-09, US-16, US-08, US-17, US-15, US-26, US-27, US-28, US-29, US-30, US-32, US-34 und US-35.
 
 > **Heuristik, nicht wissenschaftlich validiert.** Die App ersetzt keine Trainerin, keinen Trainer und keine ärztliche Beratung.
 
@@ -134,13 +134,23 @@ Wer dem Coach schreibt, was heute los ist, bekommt eine Antwort der KI (siehe [[
 
 **Hart**, wenn eines davon zutrifft:
 1. **Intervalle in den Runden:** mindestens 2 ähnlich lange schnelle Abschnitte mit ähnlich langen, im Mittel mindestens 20 % langsameren Pausen.
-2. **Puls:** mindestens 15 % der Zeit über 85 % der maximalen Herzfrequenz. Der Puls muss für mindestens die Hälfte der Zeit vorliegen.
-3. **Tempo, nur wenn der Puls nichts aussagt:** Die schnellsten 2 Minuten sind mindestens 10 % schneller als die Median-Pace der 28 Tage bis zu diesem Lauf (mindestens 3 Läufe).
+2. **Puls:** mindestens 15 % der Zeit über der Mitte von Zone 4. Bei geschätzten Zonen sind das 86 % der maximalen Herzfrequenz. Der Puls muss für mindestens die Hälfte der Zeit vorliegen.
+3. **Tempo, nur wenn der Puls nichts aussagt:** Die Pace der schnellsten 2 Minuten ist mindestens 18 % schneller als die Median-Pace der 28 Tage bis zu diesem Lauf (mindestens 3 Läufe).  
+
+**Wenn die Zonen nur geschätzt sind:** Ohne eingetragene maximale Herzfrequenz, eigene Zonen oder Zonen von Garmin kann die Schätzung weit danebenliegen. Dann zählt auch der eigene übliche Puls:
+- Üblich ist der mittlere Puls der ruhigeren Hälfte der Läufe aus den letzten 56 Tagen (mindestens 4 Läufe ab 15 Minuten).
+- Anstrengend ist es ab 12 % über diesem Wert.
+- Die Grenze für hart ist das Mittel aus diesem Wert und der Mitte der geschätzten Zone 4. Lassen sich keine Zonen schätzen, gilt nur der eigene Wert.  
+
+**Schwelle oder VO2max:** Hat ein Lauf Intervalle, entscheidet der Puls in der zweiten Hälfte der letzten zwei schnellen Abschnitte: Zone 4 ist Schwelle, Zone 5 ist VO2max. Am Anfang eines Abschnitts hinkt der Puls hinterher und sagt noch wenig aus. Die Länge entscheidet (ab 5 Minuten Schwelle, darunter VO2max), wenn
+- die Abschnitte kürzer als 3 Minuten sind,
+- der Puls fehlt oder nicht über Zone 3 kommt,
+- die Zonen nur geschätzt sind.  
 
 **Maximale Herzfrequenz**, in dieser Reihenfolge:
 1. Der Wert aus dem Profil, selbst eingetragen oder von Garmin übernommen.
 2. Mit Geburtsjahr der höhere von zwei Werten: 208 − 0,7 × Alter und der höchste mindestens 10 Sekunden gehaltene Puls aus den Läufen. Der wahre Wert liegt nie unter dem gemessenen, bei lockeren Läufen aber oft weit darüber.
-3. Ohne Geburtsjahr nur der höchste gehaltene Puls aus den Läufen, und nur, wenn er mindestens 20 % über dem üblichen Puls liegt. Sonst entscheidet das Tempo, ob ein Lauf hart war.  
+3. Ohne Geburtsjahr nur der höchste gehaltene Puls aus den Läufen, und nur, wenn er mindestens 20 % über dem üblichen Puls liegt. Sonst entscheidet der eigene übliche Puls, und ohne Puls das Tempo.    
 
 **Lang:** ab dem 1,2-Fachen des oberen Viertels dieser Läufe, mindestens aber 15 Minuten mehr (bei kurzen Läufen unter 40 Minuten entsprechend weniger, z. B. 7,5 Minuten bei 20). Höchstens 140 Minuten, ein Lauf ab 140 Minuten ist immer lang. Das obere Viertel statt des Medians, damit kurze Erholungsläufe die Grenze nicht drücken.
 
@@ -215,7 +225,9 @@ Version 2 wurde an 6 erfundenen Läufer\*innen über 26 Wochen mit 0, 25 und 40 
 - Die Grenzen für Wünsche (z. B. ein Drittel harte Läufe, 2 Tage Abstand) sind eigene Festlegungen und nicht durch Studien belegt.
 - Fehlt ein Lauf im Import, hält der Coach die Einheit für ausgefallen.
 - Wer 40 % der Einheiten auslässt, dessen Empfehlungen werden mit der Zeit kleiner.  
-- Die Altersformel liegt bei einzelnen Personen oft um 10 Schläge daneben. Liegt der wahre Wert deutlich darunter, übersieht der Coach harte Läufe ohne erkennbare Intervalle, etwa Tempoläufe. In der Simulation war das bei 17 Schlägen der Fall. Wer seine maximale Herzfrequenz kennt, trägt sie besser ein.
+- Die Altersformel liegt bei einzelnen Personen oft um 10 Schläge daneben. Der eigene übliche Puls gleicht das nur zum Teil aus: Bei einer simulierten Person mit einem Maximum 17 Schläge unter der Formel übersieht der Coach noch 44 % der harten Läufe ohne erkennbare Intervalle (vorher alle). Wer seine maximale Herzfrequenz kennt, trägt sie besser ein oder übernimmt die Zonen von Garmin.
+- Wer fast immer zügig läuft, hat auch einen hohen üblichen Puls. Sind die Zonen nur geschätzt, übersieht der Coach bei solchen Personen in der Simulation mehr harte Läufe als vorher (25 statt 13 % mit Geburtsjahr).
+- 15 % der Zeit, die Mitte von Zone 4 und 12 % über dem üblichen Puls sind eigene Festlegungen. Eine allgemein anerkannte Grenze, ab der ein Lauf hart ist, haben wir nicht gefunden.
 
 ## Änderungshistorie
 
@@ -232,7 +244,8 @@ Version 2 wurde an 6 erfundenen Läufer\*innen über 26 Wochen mit 0, 25 und 40 
 | 15.12.2026 | Version 3.2: harte Einheit vorziehen | Wer an einem harten Tag keine Zeit hat, soll die Einheit vorher laufen können, statt einen Grund dagegen zu bekommen. |  
 | 16.12.2026 | Version 3.4: Läufe kurz nacheinander als eine Einheit (US-32) | Getrennt aufgezeichnetes Ein- und Auslaufen zählte als eigene lockere Läufe. Bei jeder harten Einheit so aufgezeichnet, sank die übliche Dauer in der Simulation im Mittel um 15 Minuten. |  
 | 19.12.2026 | US-22: Pulszonen aus Profil, Garmin oder geschätzt. Anzeige auf der Detailseite und in Fortschritt. Die Trainingslogik ist unverändert. |  
-| 23.12.2026 | Version 3.5: maximale Herzfrequenz mit Geburtsjahr schätzen (US-35) | Wer nur locker läuft, erreicht sein Maximum nie. Die Schätzung war dann zu niedrig, und lockere Läufe zählten als hart. |
+| 23.12.2026 | Version 3.5: maximale Herzfrequenz mit Geburtsjahr schätzen (US-35) | Wer nur locker läuft, erreicht sein Maximum nie. Die Schätzung war dann zu niedrig, und lockere Läufe zählten als hart. |  
+| 23.12.2026 | Version 3.6: Läufe nach Pulszonen einordnen (US-34) | Der Coach nutzt jetzt die eigenen Zonen statt fester 85 %. Sind sie nur geschätzt, zählt auch der eigene übliche Puls, damit weniger lockere Läufe als hart gelten. |
 
 
 
