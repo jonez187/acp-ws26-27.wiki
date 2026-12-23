@@ -1,4 +1,5 @@
-> **Status:** Version 3.4 vom 16.12.2026, umgesetzt mit US-09, US-16, US-08, US-17, US-15, US-26, US-27, US-28, US-29 und US-32.
+> **Status:** Version 3.5 vom 23.12.2026, umgesetzt mit US-09, US-16, US-08, US-17, US-15, US-26, US-27, US-28, US-29, US-30, US-32 und US-35.
+
 > **Heuristik, nicht wissenschaftlich validiert.** Die App ersetzt keine Trainerin, keinen Trainer und keine ärztliche Beratung.
 
 ## Grundprinzip
@@ -10,7 +11,7 @@ Der Coach lernt aus den importierten Läufen den eigenen Wochenrhythmus und empf
 | Quelle | Verwendet wird |
 |---|---|
 | Importierte Läufe | Datum, Laufzeit ohne Pausen, Puls, Runden, ohne Puls das Tempo |
-| Profil | Ziel, maximale Herzfrequenz (freiwillig) |
+| Profil | Ziel, maximale Herzfrequenz (freiwillig), Geburtsjahr (freiwillig) |
 | Knöpfe auf „Heute“ | „Passt“, „Weniger Zeit“, „Fühl mich nicht gut“ |
 | Entscheidung in der App | Vorschläge annehmen oder ablehnen |
 | Hinweis an den Coach (freiwillig, mit KI) | Wünsche und Angaben zum Tag als freier Text |
@@ -136,7 +137,10 @@ Wer dem Coach schreibt, was heute los ist, bekommt eine Antwort der KI (siehe [[
 2. **Puls:** mindestens 15 % der Zeit über 85 % der maximalen Herzfrequenz. Der Puls muss für mindestens die Hälfte der Zeit vorliegen.
 3. **Tempo, nur wenn der Puls nichts aussagt:** Die schnellsten 2 Minuten sind mindestens 10 % schneller als die Median-Pace der 28 Tage bis zu diesem Lauf (mindestens 3 Läufe).
 
-**Maximale Herzfrequenz:** aus dem Profil, sonst der höchste mindestens 10 Sekunden gehaltene Wert. Er gilt nur, wenn er mindestens 20 % über dem üblichen Puls liegt. Wer nie hart läuft, erreicht sein Maximum nicht.
+**Maximale Herzfrequenz**, in dieser Reihenfolge:
+1. Der Wert aus dem Profil, selbst eingetragen oder von Garmin übernommen.
+2. Mit Geburtsjahr der höhere von zwei Werten: 208 − 0,7 × Alter und der höchste mindestens 10 Sekunden gehaltene Puls aus den Läufen. Der wahre Wert liegt nie unter dem gemessenen, bei lockeren Läufen aber oft weit darüber.
+3. Ohne Geburtsjahr nur der höchste gehaltene Puls aus den Läufen, und nur, wenn er mindestens 20 % über dem üblichen Puls liegt. Sonst entscheidet das Tempo, ob ein Lauf hart war.  
 
 **Lang:** ab dem 1,2-Fachen des oberen Viertels dieser Läufe, mindestens aber 15 Minuten mehr (bei kurzen Läufen unter 40 Minuten entsprechend weniger, z. B. 7,5 Minuten bei 20). Höchstens 140 Minuten, ein Lauf ab 140 Minuten ist immer lang. Das obere Viertel statt des Medians, damit kurze Erholungsläufe die Grenze nicht drücken.
 
@@ -149,7 +153,7 @@ Die App teilt den Puls in fünf Zonen: Sehr locker, Locker, Zügig, Schwelle, Ma
 **Woher die Zonen kommen**, in dieser Reihenfolge:
 1. Selbst im Profil unter „Puls & Zonen“ eingetragen.
 2. Von Garmin übernommen. Das passiert nur auf Knopfdruck im Profil, nie beim Abruf der Läufe. Die App liest die Zonen und den maximalen Puls aus der FIT-Datei des neuesten Laufs, denn dort stehen die Zonen, die auf der Uhr eingestellt sind.
-3. Geschätzt aus dem maximalen Puls: Zone 1 bis 60 %, Zone 2 bis 75 %, Zone 3 bis 82 %, Zone 4 bis 90 %. Ohne Angabe im Profil gilt der höchste gehaltene Puls aus den Läufen. Geschätzte Zonen sind überall als „geschätzt“ markiert.
+3. Geschätzt aus der maximalen Herzfrequenz (siehe „Einordnung der Läufe“): Zone 1 bis 60 %, Zone 2 bis 75 %, Zone 3 bis 82 %, Zone 4 bis 90 %. Im Profil steht, ob die Schätzung aus der eingetragenen Herzfrequenz, dem Alter oder den Läufen kommt.  
 
 Das Alter und die Formel „220 minus Alter“ nutzt die App nicht. Die Formel liegt bei einzelnen Personen oft mehr als 10 Schläge daneben.
 
@@ -210,7 +214,8 @@ Version 2 wurde an 6 erfundenen Läufer\*innen über 26 Wochen mit 0, 25 und 40 
 - Wer jeden nicht idealen Wunsch übernimmt, kann dauerhaft zwei harte Einheiten pro Woche laufen, auch bei nur 3 oder 4 Läufen. Der Coach weist jedes Mal darauf hin, hält aber nicht auf.
 - Die Grenzen für Wünsche (z. B. ein Drittel harte Läufe, 2 Tage Abstand) sind eigene Festlegungen und nicht durch Studien belegt.
 - Fehlt ein Lauf im Import, hält der Coach die Einheit für ausgefallen.
-- Wer 40 % der Einheiten auslässt, dessen Empfehlungen werden mit der Zeit kleiner.
+- Wer 40 % der Einheiten auslässt, dessen Empfehlungen werden mit der Zeit kleiner.  
+- Die Altersformel liegt bei einzelnen Personen oft um 10 Schläge daneben. Liegt der wahre Wert deutlich darunter, übersieht der Coach harte Läufe ohne erkennbare Intervalle, etwa Tempoläufe. In der Simulation war das bei 17 Schlägen der Fall. Wer seine maximale Herzfrequenz kennt, trägt sie besser ein.
 
 ## Änderungshistorie
 
@@ -226,6 +231,8 @@ Version 2 wurde an 6 erfundenen Läufer\*innen über 26 Wochen mit 0, 25 und 40 
 | 14.12.2026 | Version 3.1: Ruhetag nach harten und langen Tagen, Vorschau auf die Woche (US-28) | Nach einer anstrengenden Einheit soll erst einmal Pause sein, ein kurzer Lauf bleibt auf Wunsch möglich. Wer immer genau wie empfohlen läuft, läuft dadurch einen Tag pro Woche weniger. |  
 | 15.12.2026 | Version 3.2: harte Einheit vorziehen | Wer an einem harten Tag keine Zeit hat, soll die Einheit vorher laufen können, statt einen Grund dagegen zu bekommen. |  
 | 16.12.2026 | Version 3.4: Läufe kurz nacheinander als eine Einheit (US-32) | Getrennt aufgezeichnetes Ein- und Auslaufen zählte als eigene lockere Läufe. Bei jeder harten Einheit so aufgezeichnet, sank die übliche Dauer in der Simulation im Mittel um 15 Minuten. |  
-| 19.12.2026 | US-22: Pulszonen aus Profil, Garmin oder geschätzt. Anzeige auf der Detailseite und in Fortschritt. Die Trainingslogik ist unverändert. |
+| 19.12.2026 | US-22: Pulszonen aus Profil, Garmin oder geschätzt. Anzeige auf der Detailseite und in Fortschritt. Die Trainingslogik ist unverändert. |  
+| 23.12.2026 | Version 3.5: maximale Herzfrequenz mit Geburtsjahr schätzen (US-35) | Wer nur locker läuft, erreicht sein Maximum nie. Die Schätzung war dann zu niedrig, und lockere Läufe zählten als hart. |
+
 
 
