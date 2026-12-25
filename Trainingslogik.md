@@ -1,4 +1,5 @@
-> **Status:** Version 3.7 vom 25.12.2026, umgesetzt mit US-09, US-16, US-08, US-17, US-15, US-26, US-27, US-28, US-29, US-30, US-32, US-33, US-34 und US-35.  
+> **Status:** Version 3.7 vom 25.12.2026, umgesetzt mit US-09, US-16, US-08, US-17, US-15, US-26, US-27, US-28, US-29, US-30, US-32, US-33, US-34 und US-35.    
+
 > **Heuristik, nicht wissenschaftlich validiert.** Die App ersetzt keine Trainerin, keinen Trainer und keine ärztliche Beratung.
 
 ## Grundprinzip
