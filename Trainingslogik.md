@@ -1,5 +1,4 @@
-> **Status:** Version 3.6 vom 23.12.2026, umgesetzt mit US-09, US-16, US-08, US-17, US-15, US-26, US-27, US-28, US-29, US-30, US-32, US-34 und US-35.
-
+> **Status:** Version 3.7 vom 25.12.2026, umgesetzt mit US-09, US-16, US-08, US-17, US-15, US-26, US-27, US-28, US-29, US-30, US-32, US-33, US-34 und US-35.  
 > **Heuristik, nicht wissenschaftlich validiert.** Die App ersetzt keine Trainerin, keinen Trainer und keine ärztliche Beratung.
 
 ## Grundprinzip
@@ -109,7 +108,32 @@ Wer dem Coach schreibt, was heute los ist, bekommt eine Antwort der KI (siehe [[
 - **Nichts Anstrengendes** gibt es beim Wiedereinstieg, bei zu wenig Daten, nach deutlich mehr Umfang (Regel 7), nach „Weniger Zeit“ und bei Beschwerden im Hinweis.
 - **Den langen Lauf vorzuziehen** geht auch nach 6 Lauftagen in Folge. Er kommt nicht dazu, sondern tauscht den Tag.
 - Entscheidungen gelten nur für ihren Tag. Ändert sich die Empfehlung, etwa durch einen neuen Lauf, verfällt der Vorschlag.  
-- **Eine harte Einheit vorzuziehen** kommt nicht dazu, sondern ersetzt die nächste aus dem Rhythmus. An deren Tag ist danach Ruhetag (einen Tag später) oder ein lockerer Lauf (zwei Tage später), wie beim langen Lauf. „Mit morgen tauschen“ zählt als Wunsch nach der Einheit von morgen. Den Lauf von heute auf einen späteren Tag verschieben kann der Coach nicht, er entscheidet nur über den Tag selbst. Dann bleibt es beim Geplanten. Fällt eine harte oder lange Einheit aus, schlägt der Coach ohnehin vor, sie nachzuholen (siehe „Ausgefallene Einheiten“).
+- **Eine harte Einheit vorzuziehen** kommt nicht dazu, sondern ersetzt die nächste aus dem Rhythmus. An deren Tag ist danach Ruhetag (einen Tag später) oder ein lockerer Lauf (zwei Tage später), wie beim langen Lauf. „Mit morgen tauschen“ zählt als Wunsch nach der Einheit von morgen. Den Lauf von heute auf einen späteren Tag verschieben kann der Coach nicht, er entscheidet nur über den Tag selbst. Dann bleibt es beim Geplanten. Fällt eine harte oder lange Einheit aus, schlägt der Coach ohnehin vor, sie nachzuholen (siehe „Ausgefallene Einheiten“).  
+
+## Eigene Planung  
+
+Der Coach schlägt für die nächsten 7 Tage etwas vor. Auf der Seite „Deine nächsten 7 Tage“ lassen sich Einheiten auf andere Tage legen, tauschen oder ändern (Pause, locker, hart, lang). Der Coach prüft jede Änderung und nennt den Grund mit den betroffenen Tagen, wenn etwas nicht oder nicht ideal passt. Hinweise lassen sich wegklicken, sie ändern nichts an der Planung. Die KI ist daran nicht beteiligt.
+
+**Wie geprüft wird:** Immer alle 7 Tage zusammen, unter der Annahme, dass jeder Tag so gelaufen wird. Es gibt drei Stufen:
+
+| Stufe | Wann |
+|---|---|
+| **Passt** | Keine Grenze ist verletzt. |
+| **Nicht ideal** | Eine zusätzliche harte Einheit macht mehr als ein Drittel der Läufe hart, der Umfang steigt deutlich, oder danach fällt eine übliche Einheit aus. Es wird trotzdem übernommen. |
+| **Geht nicht** | Es gelten dieselben Grenzen wie bei Wünschen, zum Beispiel für den Abstand zwischen harten und langen Tagen. Es wird nicht übernommen. Wenn möglich, bietet der Coach an, eine zweite Einheit um bis zu 2 Tage mitzuverschieben. |
+
+**Umfang:** Verglichen werden die Minuten der 7 Tage mit der stärksten der letzten drei Wochen. Bis 30 % mehr passt, bis 50 % mehr ist nicht ideal, darüber geht es nicht. Was der Coach selbst vorschlägt, ist nie zu viel. Es ist egal, an welchem Tag ein zusätzlicher Lauf liegt.
+
+**Die 7 Tage danach** werden mit geprüft. Fällt dort eine übliche harte oder lange Einheit aus, nennt der Coach den Tag und bietet, wenn möglich, einen Ersatztag an. Beispiel: Die harte Einheit kommt auf Freitag, dann fällt der lange Lauf am Samstag aus. Der Coach schlägt den Sonntag vor. Liegt die gleiche Einheit höchstens 3 Tage vor ihrem üblichen Tag, gilt sie als vorgezogen und nicht als ausgefallen.
+
+**Der Rhythmus bleibt:** Ein verschobener Lauf zählt für Rhythmus und Umfang an seinem ursprünglichen Tag, für die Erholung an dem Tag, an dem er gelaufen wurde. Wird dieselbe Einheit drei Wochen hintereinander auf denselben Wochentag gelegt, ist das der neue Rhythmus.
+
+**Am Tag selbst:**
+- Die geplante Einheit ist die Empfehlung. „Warum gerade das?“ nennt die eigene Planung.
+- Wie die Einheit genau aussieht, etwa die Dauer oder die Intervalle, bestimmt weiter der Coach.
+- Passt sie wegen neuer Läufe nicht mehr, gilt die normale Empfehlung, und die Karte nennt den Grund.
+- „Weniger Zeit“, „Fühl mich nicht gut“ und Hinweise an den Coach gehen vor.
+- Nach verschobenen oder gestrichenen Einheiten fragt der Coach nicht, ob sie nachgeholt werden sollen.
 
 ## Arten von Einheiten
 
@@ -254,7 +278,9 @@ Version 2 wurde an 6 erfundenen Läufer\*innen über 26 Wochen mit 0, 25 und 40 
 | 16.12.2026 | Version 3.4: Läufe kurz nacheinander als eine Einheit (US-32) | Getrennt aufgezeichnetes Ein- und Auslaufen zählte als eigene lockere Läufe. Bei jeder harten Einheit so aufgezeichnet, sank die übliche Dauer in der Simulation im Mittel um 15 Minuten. |  
 | 19.12.2026 | US-22: Pulszonen aus Profil, Garmin oder geschätzt. Anzeige auf der Detailseite und in Fortschritt. Die Trainingslogik ist unverändert. |  
 | 23.12.2026 | Version 3.5: maximale Herzfrequenz mit Geburtsjahr schätzen (US-35) | Wer nur locker läuft, erreicht sein Maximum nie. Die Schätzung war dann zu niedrig, und lockere Läufe zählten als hart. |  
-| 23.12.2026 | Version 3.6: Läufe nach Pulszonen einordnen (US-34) | Der Coach nutzt jetzt die eigenen Zonen statt fester 85 %. Sind sie nur geschätzt, zählt auch der eigene übliche Puls, damit weniger lockere Läufe als hart gelten. |
+| 23.12.2026 | Version 3.6: Läufe nach Pulszonen einordnen (US-34) | Der Coach nutzt jetzt die eigenen Zonen statt fester 85 %. Sind sie nur geschätzt, zählt auch der eigene übliche Puls, damit weniger lockere Läufe als hart gelten. |  
+| 25.12.2026 | Version 3.7: Eigene Planung (US-33) | Die nächsten 7 Tage lassen sich umstellen, der Coach prüft mit. Bisher ging das nur am Tag selbst. Wer in einer Woche anders laufen will, behält so seinen Rhythmus und sieht vorher, was dadurch ausfällt. |
+
 
 
 
