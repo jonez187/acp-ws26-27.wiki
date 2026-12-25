@@ -44,4 +44,6 @@
 
 22.12.2026 · Sprint 3 · Claude Code · US-22: Pulszonen mit Claude Code umgesetzt (Schätzung, Übernahme von Garmin, Anzeige auf Detailseite und in Fortschritt, neue Gliederung des Profils, Tests). Mit den eigenen FIT-Dateien und im Browser mit einer Kopie der eigenen Daten geprüft.  
 
-23.12.2026 · Sprint 3 · Claude Code · US-34: Läufe nach Pulszonen einordnen und hartes Training von hohem Puls beim lockeren Laufen unterscheiden, mit Claude Code umgesetzt (Recherche, Regeln, Tests). Mit Simulationen, den eigenen Läufen und im Browser geprüft.
+23.12.2026 · Sprint 3 · Claude Code · US-34: Läufe nach Pulszonen einordnen und hartes Training von hohem Puls beim lockeren Laufen unterscheiden, mit Claude Code umgesetzt (Recherche, Regeln, Tests). Mit Simulationen, den eigenen Läufen und im Browser geprüft.  
+
+25.12.2026 · Sprint 3 · Claude Code · US-33: Planung der nächsten 7 Tage mit Claude Code umgesetzt (Entwürfe, Regeln, Planungsseite, Tests). Mit Simulationen über 16 Wochen, im Browser mit einer Kopie der eigenen Daten und mit echten KI-Antworten zu erfundenen Daten geprüft.
